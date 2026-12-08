@@ -136,6 +136,4 @@ In production the same code would read the buyer's ERP and goods-received record
 datasheet PDFs, the project schedule (Primavera / MS Project export), public price indices, MCA
 company data and GeM / CPPP award history.
 
-## Team
 
-*(add names, affiliations and division)*
