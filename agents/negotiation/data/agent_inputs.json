@@ -1,0 +1,339 @@
+{
+ "tender": {
+  "tender_id": "DDPL-MAH-DH1-2026-07",
+  "buyer": "Demo Datacentres Pvt Ltd (fictional)",
+  "site": "10 MW data centre, Mahape, Navi Mumbai (synthetic scenario)",
+  "package": "Structural and power materials for Data Hall 1",
+  "materials_deadline": "first materials 11 Jan 2027, last 23 May 2027",
+  "delay_cost_per_day_inr": 1500000,
+  "delay_cost_source": "Synthetic: hall pre-leased from 1 Jul 2027; lost rent per day of slip",
+  "data_is_synthetic": true
+ },
+ "bidders": [
+  {
+   "bidder_id": "A",
+   "name": "Demo Supplier A (fictional)",
+   "quoted_total_inr": 486496000.0,
+   "scope_gaps": [
+    {
+     "item_id": "I10",
+     "description": "Fire-rated cable sealing not quoted (excluded)",
+     "cost_to_close_inr": 4560000.0,
+     "source": "Bid intelligence agent: excluded in the bid: \"Fire-rated cable sealing is excluded from our scope.\" (p.9); priced at median of 2 other bids' rates x BOQ qty",
+     "confidence": "medium"
+    },
+    {
+     "item_id": "I01",
+     "description": "TMT steel bars Fe500D, 16 mm and 25 mm does not meet spec: Grade: offered Fe500, needs Fe500D or better; Elongation: offered 14.5 %, needs >= 16",
+     "cost_to_close_inr": 6264000.0,
+     "source": "Spec compliance agent: spec cl. 3.2 vs A_I01.pdf p.1; spec cl. 3.2 vs A_I01_MTC.pdf p.1; priced (Rs 58,000 compliant market rate - Rs 54,520 offered) x 1800 tonne",
+     "confidence": "medium",
+     "must_fix": true
+    }
+   ],
+   "p_late": 0.313,
+   "days_late_if_late": 6.7,
+   "delay_driver": "TMT steel bars Fe500D, 16 mm and 25 mm (I01): supplier slip 100%",
+   "delay_source": "Delivery risk agent: 10,000 simulated runs + CPM replay; confidence high",
+   "reliability_score": 0.771,
+   "reliability_source": "Delivery risk agent: delivery_history.csv, 60 orders, 90% range 64%-89%",
+   "prequal_passed": true,
+   "collusion_group": "A",
+   "collusion_note": "Signs of coordination with D: same odd rate 1,387.50 on I09; D is 2.5% above A on 8 of 9 lines (chance under independent pricing p = 1.4e-05; typical spread 0.012); both write 'cabel', found in no BOQ item and no other bid; both PDFs: author 'Tender Cell PC-3', software 'BidMaker 2.1'; both list director N. Joshi (fictional); in 6 past tenders together they won 6 (A 3, D 3); the loser was always 2.5% above the winner. This is a flag, not an accusation.",
+   "collusion_source": "Bid intelligence agent: collusion screen (bid, registry and history evidence; a flag needs a score of 4+ from 2+ families)",
+   "line_items": {
+    "I01": {
+     "unit_rate_inr": 54520.0,
+     "qty": 1800.0,
+     "source_page": "Bid A, p.4"
+    },
+    "I02": {
+     "unit_rate_inr": 353.4,
+     "qty": 40000.0,
+     "source_page": "Bid A, p.4"
+    },
+    "I03": {
+     "unit_rate_inr": 6324.0,
+     "qty": 12000.0,
+     "source_page": "Bid A, p.5"
+    },
+    "I04": {
+     "unit_rate_inr": 73320.0,
+     "qty": 600.0,
+     "source_page": "Bid A, p.5"
+    },
+    "I05": {
+     "unit_rate_inr": 3534000.0,
+     "qty": 6.0,
+     "source_page": "Bid A, p.6"
+    },
+    "I06": {
+     "unit_rate_inr": 17670000.0,
+     "qty": 6.0,
+     "source_page": "Bid A, p.6"
+    },
+    "I07": {
+     "unit_rate_inr": 4185000.0,
+     "qty": 12.0,
+     "source_page": "Bid A, p.7"
+    },
+    "I08": {
+     "unit_rate_inr": 2632000.0,
+     "qty": 25.0,
+     "source_page": "Bid A, p.7"
+    },
+    "I09": {
+     "unit_rate_inr": 1387.5,
+     "qty": 8000.0,
+     "source_page": "Bid A, p.8"
+    }
+   },
+   "expected_slip_se_days": 0.0505,
+   "clarifications": []
+  },
+  {
+   "bidder_id": "B",
+   "name": "Demo Supplier B (fictional)",
+   "quoted_total_inr": 492416000.0,
+   "scope_gaps": [
+    {
+     "item_id": "FREIGHT",
+     "description": "Freight to site not included (ex-works)",
+     "cost_to_close_inr": 7386240.0,
+     "source": "Bid intelligence agent: \"Rates are ex-works Pune.\" (note on page 7); estimated",
+     "confidence": "low"
+    },
+    {
+     "item_id": "I10",
+     "description": "Fire-rated cable sealing does not meet spec: Fire rating: offered 90 min, needs >= 120",
+     "cost_to_close_inr": 240000.0,
+     "source": "Spec compliance agent: spec cl. 4.6 vs B_I10.pdf p.1; priced (Rs 12,000 compliant market rate - Rs 11,400 offered) x 400 set",
+     "confidence": "medium",
+     "must_fix": true
+    }
+   ],
+   "p_late": 0.91,
+   "days_late_if_late": 9.9,
+   "delay_driver": "Diesel generator set, 2,000 kVA (I06): port congestion at JNPT 42%, supplier slip 25%, normal transit variation 17%, customs clearance hold 16%",
+   "delay_source": "Delivery risk agent: 10,000 simulated runs + CPM replay; confidence high",
+   "reliability_score": 0.635,
+   "reliability_source": "Delivery risk agent: delivery_history.csv, 60 orders, 90% range 48%-78%",
+   "prequal_passed": true,
+   "collusion_group": null,
+   "collusion_note": "",
+   "collusion_source": "Bid intelligence agent: collusion screen, no flag",
+   "line_items": {
+    "I01": {
+     "unit_rate_inr": 55100.0,
+     "qty": 1800.0,
+     "source_page": "Bid B, p.3"
+    },
+    "I02": {
+     "unit_rate_inr": 361.0,
+     "qty": 40000.0,
+     "source_page": "Bid B, p.3"
+    },
+    "I03": {
+     "unit_rate_inr": 6392.0,
+     "qty": 12000.0,
+     "source_page": "Bid B, p.3"
+    },
+    "I04": {
+     "unit_rate_inr": 74100.0,
+     "qty": 600.0,
+     "source_page": "Bid B, p.4"
+    },
+    "I05": {
+     "unit_rate_inr": 3572000.0,
+     "qty": 6.0,
+     "source_page": "Bid B, p.5"
+    },
+    "I06": {
+     "unit_rate_inr": 17290000.0,
+     "qty": 6.0,
+     "source_page": "Bid B, p.5"
+    },
+    "I07": {
+     "unit_rate_inr": 4230000.0,
+     "qty": 12.0,
+     "source_page": "Bid B, p.6"
+    },
+    "I08": {
+     "unit_rate_inr": 2660000.0,
+     "qty": 25.0,
+     "source_page": "Bid B, p.6"
+    },
+    "I09": {
+     "unit_rate_inr": 1330.0,
+     "qty": 8000.0,
+     "source_page": "Bid B, p.7"
+    },
+    "I10": {
+     "unit_rate_inr": 11400.0,
+     "qty": 400.0,
+     "source_page": "Bid B, p.7"
+    }
+   },
+   "expected_slip_se_days": 0.0648,
+   "clarifications": [
+    "Please state the power factor for the Diesel generator set, 2,000 kVA, so its prime rating in kWe can be checked against the kVA in the spec",
+    "Please send the datasheet for Galvanised cable trays (we need: finish, zinc coating, sheet thickness)"
+   ]
+  },
+  {
+   "bidder_id": "C",
+   "name": "Demo Supplier C (fictional)",
+   "quoted_total_inr": 500496000.0,
+   "scope_gaps": [],
+   "p_late": 0.015,
+   "days_late_if_late": 4.4,
+   "delay_driver": "No item is likely to delay the project",
+   "delay_source": "Delivery risk agent: 10,000 simulated runs + CPM replay; confidence high",
+   "reliability_score": 0.896,
+   "reliability_source": "Delivery risk agent: delivery_history.csv, 60 orders, 90% range 79%-97%",
+   "prequal_passed": true,
+   "collusion_group": null,
+   "collusion_note": "",
+   "collusion_source": "Bid intelligence agent: collusion screen, no flag",
+   "line_items": {
+    "I01": {
+     "unit_rate_inr": 55680.0,
+     "qty": 1800.0,
+     "source_page": "Bid C, p.5"
+    },
+    "I02": {
+     "unit_rate_inr": 364.8,
+     "qty": 40000.0,
+     "source_page": "Bid C, p.5"
+    },
+    "I03": {
+     "unit_rate_inr": 6460.0,
+     "qty": 12000.0,
+     "source_page": "Bid C, p.6"
+    },
+    "I04": {
+     "unit_rate_inr": 74880.0,
+     "qty": 600.0,
+     "source_page": "Bid C, p.6"
+    },
+    "I05": {
+     "unit_rate_inr": 3610000.0,
+     "qty": 6.0,
+     "source_page": "Bid C, p.7"
+    },
+    "I06": {
+     "unit_rate_inr": 18050000.0,
+     "qty": 6.0,
+     "source_page": "Bid C, p.7"
+    },
+    "I07": {
+     "unit_rate_inr": 4230000.0,
+     "qty": 12.0,
+     "source_page": "Bid C, p.8"
+    },
+    "I08": {
+     "unit_rate_inr": 2688000.0,
+     "qty": 25.0,
+     "source_page": "Bid C, p.8"
+    },
+    "I09": {
+     "unit_rate_inr": 1344.0,
+     "qty": 8000.0,
+     "source_page": "Bid C, p.9"
+    },
+    "I10": {
+     "unit_rate_inr": 11400.0,
+     "qty": 400.0,
+     "source_page": "Bid C, p.9"
+    }
+   },
+   "expected_slip_se_days": 0.0069,
+   "clarifications": [
+    "Please confirm: I08 (p.8): printed amount 62,720,000.00 but qty x rate = 67,200,000.00"
+   ]
+  },
+  {
+   "bidder_id": "D",
+   "name": "Demo Supplier D (fictional)",
+   "quoted_total_inr": 498366680.0,
+   "scope_gaps": [
+    {
+     "item_id": "I10",
+     "description": "Fire-rated cable sealing not quoted (absent)",
+     "cost_to_close_inr": 4560000.0,
+     "source": "Bid intelligence agent: absent from the price schedule (no line maps to this BOQ item); priced at median of 2 other bids' rates x BOQ qty",
+     "confidence": "medium"
+    },
+    {
+     "item_id": "I07",
+     "description": "Modular UPS, 500 kVA does not meet spec: Rating: offered 400 kVA, needs >= 500",
+     "cost_to_close_inr": 2527200.0,
+     "source": "Spec compliance agent: spec cl. 4.3 vs D_I07.pdf p.1; priced (Rs 45.00 lakh compliant market rate - Rs 42.89 lakh offered) x 12 unit",
+     "confidence": "medium",
+     "must_fix": true
+    }
+   ],
+   "p_late": 0.036,
+   "days_late_if_late": 3.5,
+   "delay_driver": "TMT steel bars Fe500D, 16 mm and 25 mm (I01): supplier slip 99%",
+   "delay_source": "Delivery risk agent: 10,000 simulated runs + CPM replay; confidence high",
+   "reliability_score": 0.874,
+   "reliability_source": "Delivery risk agent: delivery_history.csv, 60 orders, 90% range 76%-96%",
+   "prequal_passed": true,
+   "collusion_group": "A",
+   "collusion_note": "Signs of coordination with A: same odd rate 1,387.50 on I09; D is 2.5% above A on 8 of 9 lines (chance under independent pricing p = 1.4e-05; typical spread 0.012); both write 'cabel', found in no BOQ item and no other bid; both PDFs: author 'Tender Cell PC-3', software 'BidMaker 2.1'; both list director N. Joshi (fictional); in 6 past tenders together they won 6 (A 3, D 3); the loser was always 2.5% above the winner. This is a flag, not an accusation.",
+   "collusion_source": "Bid intelligence agent: collusion screen (bid, registry and history evidence; a flag needs a score of 4+ from 2+ families)",
+   "line_items": {
+    "I01": {
+     "unit_rate_inr": 55883.0,
+     "qty": 1800.0,
+     "source_page": "Bid D, p.3"
+    },
+    "I02": {
+     "unit_rate_inr": 362.22,
+     "qty": 40000.0,
+     "source_page": "Bid D, p.3"
+    },
+    "I03": {
+     "unit_rate_inr": 6481.76,
+     "qty": 12000.0,
+     "source_page": "Bid D, p.4"
+    },
+    "I04": {
+     "unit_rate_inr": 75153.0,
+     "qty": 600.0,
+     "source_page": "Bid D, p.4"
+    },
+    "I05": {
+     "unit_rate_inr": 3622160.0,
+     "qty": 6.0,
+     "source_page": "Bid D, p.5"
+    },
+    "I06": {
+     "unit_rate_inr": 18110800.0,
+     "qty": 6.0,
+     "source_page": "Bid D, p.5"
+    },
+    "I07": {
+     "unit_rate_inr": 4289400.0,
+     "qty": 12.0,
+     "source_page": "Bid D, p.6"
+    },
+    "I08": {
+     "unit_rate_inr": 2697800.0,
+     "qty": 25.0,
+     "source_page": "Bid D, p.6"
+    },
+    "I09": {
+     "unit_rate_inr": 1387.5,
+     "qty": 8000.0,
+     "source_page": "Bid D, p.7"
+    }
+   },
+   "expected_slip_se_days": 0.009,
+   "clarifications": [
+    "Please address: Offer valid for only 15 days (tender asks for at least 90)"
+   ]
+  }
+ ]
+}

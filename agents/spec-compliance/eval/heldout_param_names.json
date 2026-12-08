@@ -1,0 +1,127 @@
+{
+ "note": "Datasheet parameter names NOT used by the generator. Written before the matching vocabulary. 'dev' may be used to improve matching; 'test' is frozen and never used for tuning.",
+ "dev": [
+  [
+   "I06",
+   "Continuous output (prime)",
+   "rating"
+  ],
+  [
+   "I01",
+   "Yield strength (0.2% proof)",
+   "proof_stress"
+  ],
+  [
+   "I01",
+   "% Elongation",
+   "elongation"
+  ],
+  [
+   "I07",
+   "Output kVA",
+   "rating"
+  ],
+  [
+   "I07",
+   "System efficiency (on-line mode)",
+   "efficiency"
+  ],
+  [
+   "I07",
+   "Autonomy at 100% load",
+   "backup"
+  ],
+  [
+   "I09",
+   "Galvanising thickness",
+   "zinc"
+  ],
+  [
+   "I05",
+   "Percentage impedance",
+   "impedance"
+  ],
+  [
+   "I06",
+   "Sound pressure level @1m",
+   "noise"
+  ],
+  [
+   "I10",
+   "Fire resistance",
+   "fire_rating"
+  ],
+  [
+   "I08",
+   "Conductor material",
+   "conductor"
+  ],
+  [
+   "I06",
+   "Emission compliance",
+   "emission"
+  ]
+ ],
+ "test": [
+  [
+   "I06",
+   "Prime power rating",
+   "rating"
+  ],
+  [
+   "I01",
+   "0.2% PS",
+   "proof_stress"
+  ],
+  [
+   "I01",
+   "Elongation at fracture",
+   "elongation"
+  ],
+  [
+   "I07",
+   "Nominal power",
+   "rating"
+  ],
+  [
+   "I07",
+   "AC-AC efficiency",
+   "efficiency"
+  ],
+  [
+   "I07",
+   "Runtime at full load",
+   "backup"
+  ],
+  [
+   "I09",
+   "Zinc mass",
+   "zinc"
+  ],
+  [
+   "I05",
+   "Short-circuit impedance",
+   "impedance"
+  ],
+  [
+   "I06",
+   "Acoustic level",
+   "noise"
+  ],
+  [
+   "I10",
+   "Integrity / insulation rating",
+   "fire_rating"
+  ],
+  [
+   "I08",
+   "Core material",
+   "conductor"
+  ],
+  [
+   "I06",
+   "Emission standard",
+   "emission"
+  ]
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "scenario": "clean",
+  "seed": 11,
+  "findings": [],
+  "note": "Hidden answer key. The agent never reads this file. Every other requirement complies."
+}

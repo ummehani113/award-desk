@@ -1,0 +1,11 @@
+item_id,item,category
+I01,"TMT steel bars Fe500D, 16 mm and 25 mm",rebar
+I02,OPC 53 grade cement,cement
+I03,Ready-mix concrete M35,rmc
+I04,Structural steel roof beams,structural_steel
+I05,"11 kV/433 V dry-type transformer, 2.5 MVA",transformer
+I06,"Diesel generator set, 2,000 kVA",dg_set
+I07,"Modular UPS, 500 kVA",ups
+I08,LT XLPE copper power cable,cable
+I09,Galvanised cable trays,cable_tray
+I10,Fire-rated cable sealing,fire_sealing

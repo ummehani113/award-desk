@@ -1,0 +1,55 @@
+{
+  "scenario": "main",
+  "seed": 42,
+  "findings": [
+    {
+      "bidder": "A",
+      "item_id": "I01",
+      "param": "grade",
+      "status": "deviates"
+    },
+    {
+      "bidder": "A",
+      "item_id": "I01",
+      "param": "elongation",
+      "status": "deviates"
+    },
+    {
+      "bidder": "B",
+      "item_id": "I06",
+      "param": "rating",
+      "status": "not_checkable"
+    },
+    {
+      "bidder": "B",
+      "item_id": "I10",
+      "param": "fire_rating",
+      "status": "deviates"
+    },
+    {
+      "bidder": "B",
+      "item_id": "I09",
+      "param": "*",
+      "status": "missing_submittal"
+    },
+    {
+      "bidder": "D",
+      "item_id": "I07",
+      "param": "rating",
+      "status": "deviates"
+    },
+    {
+      "bidder": "D",
+      "item_id": "I07",
+      "param": "rating",
+      "status": "conflicting"
+    },
+    {
+      "bidder": "D",
+      "item_id": "I05",
+      "param": "impedance",
+      "status": "deviates"
+    }
+  ],
+  "note": "Hidden answer key. The agent never reads this file. Every other requirement complies."
+}

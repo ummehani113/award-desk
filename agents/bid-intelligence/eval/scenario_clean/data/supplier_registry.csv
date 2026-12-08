@@ -1,0 +1,5 @@
+supplier_id,name,cin,directors,registered_address,phone,licence_no,licence_expiry,turnover_cr_last_fy,source
+A,Demo Supplier A (fictional),U00000MH2010PTC000000 (fictional),R. Iyer (fictional);G. Reddy (fictional),"GIDC Vapi, Gujarat",+91-22-5550-1000,ELC/2019/4400 (fictional),2028-03-31,219.6,SYNTHETIC registry. Production: MCA company master data / licence records
+B,Demo Supplier B (fictional),U00000MH2011PTC000001 (fictional),M. Das (fictional);K. Shah (fictional),"Sector 18, Noida",+91-22-5550-1037,ELC/2020/4401 (fictional),2028-03-31,43.5,SYNTHETIC registry. Production: MCA company master data / licence records
+C,Demo Supplier C (fictional),U00000MH2012PTC000002 (fictional),S. Kulkarni (fictional);V. Rao (fictional),"Ambattur Industrial Estate, Chennai",+91-22-5550-1074,ELC/2021/4402 (fictional),2028-03-31,73.7,SYNTHETIC registry. Production: MCA company master data / licence records
+D,Demo Supplier D (fictional),U00000MH2013PTC000003 (fictional),H. Bhat (fictional);P. Nair (fictional),"Plot 12, MIDC Bhosari, Pune",+91-22-5550-1111,ELC/2022/4403 (fictional),2028-03-31,219.3,SYNTHETIC registry. Production: MCA company master data / licence records

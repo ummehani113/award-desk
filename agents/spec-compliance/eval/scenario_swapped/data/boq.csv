@@ -1,0 +1,11 @@
+item_id,item,unit,qty,spec_clause
+I01,"TMT steel bars Fe500D, 16 mm and 25 mm",tonne,1800,3.2
+I02,OPC 53 grade cement,bag,40000,3.3
+I03,Ready-mix concrete M35,m3,12000,3.4
+I04,Structural steel roof beams,tonne,600,3.5
+I05,"11 kV/433 V dry-type transformer, 2.5 MVA",unit,6,4.1
+I06,"Diesel generator set, 2,000 kVA",unit,6,4.2
+I07,"Modular UPS, 500 kVA",unit,12,4.3
+I08,LT XLPE copper power cable,km,25,4.4
+I09,Galvanised cable trays,m,8000,4.5
+I10,Fire-rated cable sealing,set,400,4.6

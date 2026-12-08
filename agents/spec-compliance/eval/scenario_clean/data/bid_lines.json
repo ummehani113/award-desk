@@ -1,0 +1,293 @@
+{
+ "note": "Same format as the bid intelligence agent's line_items (agent 1 output).",
+ "bidders": {
+  "A": [
+   {
+    "item_id": "I01",
+    "description_as_quoted": "TMT steel bars Fe500D, 16 mm and 25 mm",
+    "unit_rate_inr": 55065.47,
+    "qty": 1800,
+    "source_page": "Bid A, p.3"
+   },
+   {
+    "item_id": "I02",
+    "description_as_quoted": "OPC 53 grade cement",
+    "unit_rate_inr": 363.43,
+    "qty": 40000,
+    "source_page": "Bid A, p.3"
+   },
+   {
+    "item_id": "I03",
+    "description_as_quoted": "Ready-mix concrete M35",
+    "unit_rate_inr": 6664.5,
+    "qty": 12000,
+    "source_page": "Bid A, p.4"
+   },
+   {
+    "item_id": "I04",
+    "description_as_quoted": "Structural steel roof beams",
+    "unit_rate_inr": 74120.85,
+    "qty": 600,
+    "source_page": "Bid A, p.4"
+   },
+   {
+    "item_id": "I05",
+    "description_as_quoted": "11 kV/433 V dry-type transformer, 2.5 MVA",
+    "unit_rate_inr": 3621436.79,
+    "qty": 6,
+    "source_page": "Bid A, p.5"
+   },
+   {
+    "item_id": "I06",
+    "description_as_quoted": "Diesel generator set, 2,000 kVA",
+    "unit_rate_inr": 18205420.26,
+    "qty": 6,
+    "source_page": "Bid A, p.5"
+   },
+   {
+    "item_id": "I07",
+    "description_as_quoted": "Modular UPS, 500 kVA",
+    "unit_rate_inr": 4194013.15,
+    "qty": 12,
+    "source_page": "Bid A, p.6"
+   },
+   {
+    "item_id": "I08",
+    "description_as_quoted": "LT XLPE copper power cable",
+    "unit_rate_inr": 2669167.37,
+    "qty": 25,
+    "source_page": "Bid A, p.6"
+   },
+   {
+    "item_id": "I09",
+    "description_as_quoted": "Galvanised cable trays",
+    "unit_rate_inr": 1345.32,
+    "qty": 8000,
+    "source_page": "Bid A, p.7"
+   },
+   {
+    "item_id": "I10",
+    "description_as_quoted": "Fire-rated cable sealing",
+    "unit_rate_inr": 11658.52,
+    "qty": 400,
+    "source_page": "Bid A, p.7"
+   }
+  ],
+  "B": [
+   {
+    "item_id": "I01",
+    "description_as_quoted": "TMT steel bars Fe500D, 16 mm and 25 mm",
+    "unit_rate_inr": 53714.85,
+    "qty": 1800,
+    "source_page": "Bid B, p.3"
+   },
+   {
+    "item_id": "I02",
+    "description_as_quoted": "OPC 53 grade cement",
+    "unit_rate_inr": 357.09,
+    "qty": 40000,
+    "source_page": "Bid B, p.3"
+   },
+   {
+    "item_id": "I03",
+    "description_as_quoted": "Ready-mix concrete M35",
+    "unit_rate_inr": 6296.08,
+    "qty": 12000,
+    "source_page": "Bid B, p.4"
+   },
+   {
+    "item_id": "I04",
+    "description_as_quoted": "Structural steel roof beams",
+    "unit_rate_inr": 75864.9,
+    "qty": 600,
+    "source_page": "Bid B, p.4"
+   },
+   {
+    "item_id": "I05",
+    "description_as_quoted": "11 kV/433 V dry-type transformer, 2.5 MVA",
+    "unit_rate_inr": 3667279.31,
+    "qty": 6,
+    "source_page": "Bid B, p.5"
+   },
+   {
+    "item_id": "I06",
+    "description_as_quoted": "Diesel generator set, 2,000 kVA",
+    "unit_rate_inr": 17531722.22,
+    "qty": 6,
+    "source_page": "Bid B, p.5"
+   },
+   {
+    "item_id": "I07",
+    "description_as_quoted": "Modular UPS, 500 kVA",
+    "unit_rate_inr": 4427291.58,
+    "qty": 12,
+    "source_page": "Bid B, p.6"
+   },
+   {
+    "item_id": "I08",
+    "description_as_quoted": "LT XLPE copper power cable",
+    "unit_rate_inr": 2751585.92,
+    "qty": 25,
+    "source_page": "Bid B, p.6"
+   },
+   {
+    "item_id": "I09",
+    "description_as_quoted": "Galvanised cable trays",
+    "unit_rate_inr": 1347.51,
+    "qty": 8000,
+    "source_page": "Bid B, p.7"
+   },
+   {
+    "item_id": "I10",
+    "description_as_quoted": "Fire-rated cable sealing",
+    "unit_rate_inr": 11520.14,
+    "qty": 400,
+    "source_page": "Bid B, p.7"
+   }
+  ],
+  "C": [
+   {
+    "item_id": "I01",
+    "description_as_quoted": "TMT steel bars Fe500D, 16 mm and 25 mm",
+    "unit_rate_inr": 53953.75,
+    "qty": 1800,
+    "source_page": "Bid C, p.3"
+   },
+   {
+    "item_id": "I02",
+    "description_as_quoted": "OPC 53 grade cement",
+    "unit_rate_inr": 349.97,
+    "qty": 40000,
+    "source_page": "Bid C, p.3"
+   },
+   {
+    "item_id": "I03",
+    "description_as_quoted": "Ready-mix concrete M35",
+    "unit_rate_inr": 6489.54,
+    "qty": 12000,
+    "source_page": "Bid C, p.4"
+   },
+   {
+    "item_id": "I04",
+    "description_as_quoted": "Structural steel roof beams",
+    "unit_rate_inr": 72061.92,
+    "qty": 600,
+    "source_page": "Bid C, p.4"
+   },
+   {
+    "item_id": "I05",
+    "description_as_quoted": "11 kV/433 V dry-type transformer, 2.5 MVA",
+    "unit_rate_inr": 3542981.44,
+    "qty": 6,
+    "source_page": "Bid C, p.5"
+   },
+   {
+    "item_id": "I06",
+    "description_as_quoted": "Diesel generator set, 2,000 kVA",
+    "unit_rate_inr": 17778799.62,
+    "qty": 6,
+    "source_page": "Bid C, p.5"
+   },
+   {
+    "item_id": "I07",
+    "description_as_quoted": "Modular UPS, 500 kVA",
+    "unit_rate_inr": 4148799.16,
+    "qty": 12,
+    "source_page": "Bid C, p.6"
+   },
+   {
+    "item_id": "I08",
+    "description_as_quoted": "LT XLPE copper power cable",
+    "unit_rate_inr": 2660436.07,
+    "qty": 25,
+    "source_page": "Bid C, p.6"
+   },
+   {
+    "item_id": "I09",
+    "description_as_quoted": "Galvanised cable trays",
+    "unit_rate_inr": 1328.09,
+    "qty": 8000,
+    "source_page": "Bid C, p.7"
+   },
+   {
+    "item_id": "I10",
+    "description_as_quoted": "Fire-rated cable sealing",
+    "unit_rate_inr": 11697.09,
+    "qty": 400,
+    "source_page": "Bid C, p.7"
+   }
+  ],
+  "D": [
+   {
+    "item_id": "I01",
+    "description_as_quoted": "TMT steel bars Fe500D, 16 mm and 25 mm",
+    "unit_rate_inr": 55317.1,
+    "qty": 1800,
+    "source_page": "Bid D, p.3"
+   },
+   {
+    "item_id": "I02",
+    "description_as_quoted": "OPC 53 grade cement",
+    "unit_rate_inr": 365.42,
+    "qty": 40000,
+    "source_page": "Bid D, p.3"
+   },
+   {
+    "item_id": "I03",
+    "description_as_quoted": "Ready-mix concrete M35",
+    "unit_rate_inr": 6476.9,
+    "qty": 12000,
+    "source_page": "Bid D, p.4"
+   },
+   {
+    "item_id": "I04",
+    "description_as_quoted": "Structural steel roof beams",
+    "unit_rate_inr": 75118.62,
+    "qty": 600,
+    "source_page": "Bid D, p.4"
+   },
+   {
+    "item_id": "I05",
+    "description_as_quoted": "11 kV/433 V dry-type transformer, 2.5 MVA",
+    "unit_rate_inr": 3608960.48,
+    "qty": 6,
+    "source_page": "Bid D, p.5"
+   },
+   {
+    "item_id": "I06",
+    "description_as_quoted": "Diesel generator set, 2,000 kVA",
+    "unit_rate_inr": 17823531.18,
+    "qty": 6,
+    "source_page": "Bid D, p.5"
+   },
+   {
+    "item_id": "I07",
+    "description_as_quoted": "Modular UPS, 500 kVA",
+    "unit_rate_inr": 4431814.44,
+    "qty": 12,
+    "source_page": "Bid D, p.6"
+   },
+   {
+    "item_id": "I08",
+    "description_as_quoted": "LT XLPE copper power cable",
+    "unit_rate_inr": 2757215.88,
+    "qty": 25,
+    "source_page": "Bid D, p.6"
+   },
+   {
+    "item_id": "I09",
+    "description_as_quoted": "Galvanised cable trays",
+    "unit_rate_inr": 1364.46,
+    "qty": 8000,
+    "source_page": "Bid D, p.7"
+   },
+   {
+    "item_id": "I10",
+    "description_as_quoted": "Fire-rated cable sealing",
+    "unit_rate_inr": 11592.09,
+    "qty": 400,
+    "source_page": "Bid D, p.7"
+   }
+  ]
+ }
+}

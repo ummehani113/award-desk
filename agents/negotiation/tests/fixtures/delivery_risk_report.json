@@ -1,0 +1,2384 @@
+{
+ "agent": "delivery-risk-agent",
+ "tender_id": "DDPL-MAH-DH1-2026-07",
+ "package": "Structural and power materials for Data Hall 1",
+ "po_date": "2026-12-14",
+ "project_start": "2027-01-04",
+ "delay_cost_per_day_inr": 1500000.0,
+ "runs": 10000,
+ "seed": 42,
+ "schedule": {
+  "planned_finish": "2027-06-28",
+  "final_milestone": "A13 Data hall ready for fit-out",
+  "critical_path": [
+   "A01",
+   "A02",
+   "A03",
+   "A04",
+   "A05",
+   "A08",
+   "A10",
+   "A11",
+   "A12",
+   "A13"
+  ],
+  "need_by": {
+   "I01": "2027-01-11",
+   "I02": "2027-01-11",
+   "I03": "2027-01-11",
+   "I04": "2027-03-27",
+   "I05": "2027-05-11",
+   "I06": "2027-05-11",
+   "I07": "2027-05-11",
+   "I08": "2027-05-11",
+   "I09": "2027-02-10",
+   "I10": "2027-05-23"
+  },
+  "float_days": {
+   "I01": 0.0,
+   "I02": 0.0,
+   "I03": 0.0,
+   "I04": 0.0,
+   "I05": 5.0,
+   "I06": 0.0,
+   "I07": 3.0,
+   "I08": 0.0,
+   "I09": 70.0,
+   "I10": 0.0
+  }
+ },
+ "bidders": {
+  "A": {
+   "bidder_id": "A",
+   "p_late": {
+    "value": 0.3133,
+    "unit": "probability",
+    "source": "Delivery risk agent: 10,000 simulated runs + CPM replay (routes.csv, risk_factors.csv, schedule.csv, delivery_history.csv)",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": "simulation error margin +/- 0.009"
+   },
+   "days_late_if_late": {
+    "value": 6.6888,
+    "unit": "days",
+    "source": "Average project slip in late runs",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": ""
+   },
+   "slip_p50_days": 0.0,
+   "slip_p80_days": 3.0,
+   "expected_slip_days": 2.1,
+   "expected_slip_se_days": 0.0505,
+   "expected_delay_cost_inr": {
+    "value": 3153667.3584,
+    "unit": "INR",
+    "source": "expected slip x delay cost per day (Synthetic: hall pre-leased from 1 Jul 2027; lost rent per day of slip)",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": ""
+   },
+   "delay_driver": "TMT steel bars Fe500D, 16 mm and 25 mm (I01): supplier slip 100%",
+   "slip_days_by_cause": {
+    "supplier slip": 0.995,
+    "normal transit variation": 0.005
+   },
+   "item_risks": [
+    {
+     "item_id": "I01",
+     "item": "TMT steel bars Fe500D, 16 mm and 25 mm",
+     "quoted_lead_weeks": 3.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-04",
+     "arrival_p50": "2027-01-07",
+     "arrival_p80": "2027-01-13",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.322,
+     "avg_days_after_need_by_when_late": 6.3,
+     "p_causes_slip": 0.296,
+     "share_of_project_slip_days": 0.953,
+     "verdict": "critical: often delays the project"
+    },
+    {
+     "item_id": "I02",
+     "item": "OPC 53 grade cement",
+     "quoted_lead_weeks": 2.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2026-12-28",
+     "arrival_p50": "2026-12-28",
+     "arrival_p80": "2026-12-28",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.003,
+     "avg_days_after_need_by_when_late": 2.2,
+     "p_causes_slip": 0.001,
+     "share_of_project_slip_days": 0.002,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I03",
+     "item": "Ready-mix concrete M35",
+     "quoted_lead_weeks": 2.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2026-12-28",
+     "arrival_p50": "2026-12-28",
+     "arrival_p80": "2026-12-28",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.003,
+     "avg_days_after_need_by_when_late": 2.8,
+     "p_causes_slip": 0.002,
+     "share_of_project_slip_days": 0.003,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I04",
+     "item": "Structural steel roof beams",
+     "quoted_lead_weeks": 10.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-22",
+     "arrival_p50": "2027-02-25",
+     "arrival_p80": "2027-03-04",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-03-27",
+     "float_days": 0.0,
+     "p_arrive_late": 0.006,
+     "avg_days_after_need_by_when_late": 10.4,
+     "p_causes_slip": 0.005,
+     "share_of_project_slip_days": 0.029,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I05",
+     "item": "11 kV/433 V dry-type transformer, 2.5 MVA",
+     "quoted_lead_weeks": 16.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2027-04-05",
+     "arrival_p50": "2027-04-05",
+     "arrival_p80": "2027-04-05",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 5.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I06",
+     "item": "Diesel generator set, 2,000 kVA",
+     "quoted_lead_weeks": 20.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2027-05-03",
+     "arrival_p50": "2027-05-03",
+     "arrival_p80": "2027-05-03",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.016,
+     "avg_days_after_need_by_when_late": 1.9,
+     "p_causes_slip": 0.01,
+     "share_of_project_slip_days": 0.012,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I07",
+     "item": "Modular UPS, 500 kVA",
+     "quoted_lead_weeks": 14.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2027-03-22",
+     "arrival_p50": "2027-03-22",
+     "arrival_p80": "2027-03-28",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 3.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 14.9,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.001,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I08",
+     "item": "LT XLPE copper power cable",
+     "quoted_lead_weeks": 10.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-22",
+     "arrival_p50": "2027-02-22",
+     "arrival_p80": "2027-02-28",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I09",
+     "item": "Galvanised cable trays",
+     "quoted_lead_weeks": 5.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-18",
+     "arrival_p50": "2027-01-21",
+     "arrival_p80": "2027-01-28",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-02-10",
+     "float_days": 70.0,
+     "p_arrive_late": 0.025,
+     "avg_days_after_need_by_when_late": 6.9,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I10",
+     "item": "Fire-rated cable sealing",
+     "quoted_lead_weeks": 6.0,
+     "quote_source": "Bid A, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-25",
+     "arrival_p50": "2027-01-25",
+     "arrival_p80": "2027-02-01",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-23",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    }
+   ],
+   "flags": [],
+   "needs_review_items": [],
+   "actions": [
+    {
+     "item_id": "I01",
+     "lever": "L01",
+     "ask": "Bring I01 dispatch forward by 3 days (or place its PO 3 days earlier); production moves from Jan-Mar (44% on time for this supplier) into rest of year (77%)",
+     "p_late_after": 0.026,
+     "item_p_causes_slip_after": 0.004,
+     "expected_slip_days_saved": 1.98,
+     "net_value_inr": {
+      "value": 2969111.5729,
+      "unit": "INR",
+      "source": "(slip days saved x Rs 15.00 lakh/day) - lever cost (Commercial ask; no direct cost assumed (estimate))",
+      "confidence": "low",
+      "is_estimate": true,
+      "note": "lever cost Rs 0"
+     },
+     "worth_it": true
+    }
+   ],
+   "reliability": {
+    "supplier_id": "A",
+    "overall": {
+     "level": "A",
+     "on_time": {
+      "value": 0.7709,
+      "unit": "probability",
+      "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+      "confidence": "high",
+      "is_estimate": true,
+      "note": "60 orders at this level (18 late through the supplier's own fault, 10 late from outside causes, not counted against it); 90% range 63% to 89%"
+     },
+     "range_90": [
+      0.635,
+      0.886
+     ],
+     "typical_slip_days_when_late": 5.8,
+     "n_orders": 60
+    },
+    "by_season": {
+     "Jan-Mar": {
+      "level": "AxJan-Mar",
+      "on_time": {
+       "value": 0.6158,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "14 orders at this level (9 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 30% to 89%"
+      },
+      "range_90": [
+       0.302,
+       0.886
+      ],
+      "typical_slip_days_when_late": 7.0,
+      "n_orders": 14
+     },
+     "rest of year": {
+      "level": "Axrest of year",
+      "on_time": {
+       "value": 0.809,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "high",
+       "is_estimate": true,
+       "note": "46 orders at this level (9 late through the supplier's own fault, 10 late from outside causes, not counted against it); 90% range 65% to 93%"
+      },
+      "range_90": [
+       0.646,
+       0.934
+      ],
+      "typical_slip_days_when_late": 4.8,
+      "n_orders": 46
+     }
+    },
+    "by_season_and_group": {
+     "Jan-Mar / civil": {
+      "level": "AxJan-Marxcivil",
+      "on_time": {
+       "value": 0.7221,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "3 orders at this level (0 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 34% to 97%"
+      },
+      "range_90": [
+       0.342,
+       0.974
+      ],
+      "typical_slip_days_when_late": 7.0,
+      "n_orders": 3
+     },
+     "Jan-Mar / electrical": {
+      "level": "AxJan-Marxelectrical",
+      "on_time": {
+       "value": 0.6158,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "0 orders at this level (0 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 18% to 96%; no history: industry prior only"
+      },
+      "range_90": [
+       0.179,
+       0.958
+      ],
+      "typical_slip_days_when_late": 7.0,
+      "n_orders": 0
+     },
+     "Jan-Mar / steel": {
+      "level": "AxJan-Marxsteel",
+      "on_time": {
+       "value": 0.4449,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "11 orders at this level (9 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 13% to 78%"
+      },
+      "range_90": [
+       0.133,
+       0.782
+      ],
+      "typical_slip_days_when_late": 8.0,
+      "n_orders": 11
+     },
+     "rest of year / civil": {
+      "level": "Axrest of yearxcivil",
+      "on_time": {
+       "value": 0.8593,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "5 orders at this level (0 late through the supplier's own fault, 2 late from outside causes, not counted against it); 90% range 53% to 100%"
+      },
+      "range_90": [
+       0.53,
+       0.999
+      ],
+      "typical_slip_days_when_late": 4.8,
+      "n_orders": 5
+     },
+     "rest of year / electrical": {
+      "level": "Axrest of yearxelectrical",
+      "on_time": {
+       "value": 0.8859,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "12 orders at this level (1 late through the supplier's own fault, 4 late from outside causes, not counted against it); 90% range 64% to 100%"
+      },
+      "range_90": [
+       0.644,
+       0.997
+      ],
+      "typical_slip_days_when_late": 4.7,
+      "n_orders": 12
+     },
+     "rest of year / steel": {
+      "level": "Axrest of yearxsteel",
+      "on_time": {
+       "value": 0.7674,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "medium",
+       "is_estimate": true,
+       "note": "29 orders at this level (8 late through the supplier's own fault, 4 late from outside causes, not counted against it); 90% range 57% to 92%"
+      },
+      "range_90": [
+       0.568,
+       0.922
+      ],
+      "typical_slip_days_when_late": 4.4,
+      "n_orders": 29
+     }
+    },
+    "evidence": [
+     {
+      "order_id": "PO-0052",
+      "remark": "mill allotment pending, yr end rush",
+      "label": "supplier",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0029",
+      "remark": "mill allotment pending, yr end rush",
+      "label": "supplier",
+      "days_late": 9
+     },
+     {
+      "order_id": "PO-0026",
+      "remark": "Mill backlog, material not rolled",
+      "label": "supplier",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0049",
+      "remark": "rolling schedule slipped at mill",
+      "label": "supplier",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0025",
+      "remark": "delayed",
+      "label": "unknown",
+      "days_late": 7
+     },
+     {
+      "order_id": "PO-0014",
+      "remark": "monsoon flooding on route",
+      "label": "external:RF05",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0001",
+      "remark": "monsoon flooding on route",
+      "label": "external:RF05",
+      "days_late": 8
+     },
+     {
+      "order_id": "PO-0043",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0031",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0053",
+      "remark": "monsoon flooding on route",
+      "label": "external:RF05",
+      "days_late": 2
+     },
+     {
+      "order_id": "PO-0051",
+      "remark": "delay, see mail",
+      "label": "unknown",
+      "days_late": 11
+     },
+     {
+      "order_id": "PO-0048",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0059",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0003",
+      "remark": "FAT slot not available, testing delayed",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0030",
+      "remark": "rolling schedule slipped at mill",
+      "label": "supplier",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0019",
+      "remark": "monsoon flooding on route",
+      "label": "external:RF05",
+      "days_late": 9
+     },
+     {
+      "order_id": "PO-0013",
+      "remark": "manpower issue at vendor works",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0056",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0057",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0015",
+      "remark": "rolling schedule slipped at mill",
+      "label": "supplier",
+      "days_late": 22
+     },
+     {
+      "order_id": "PO-0022",
+      "remark": "despatch delayed by vendor",
+      "label": "supplier",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0042",
+      "remark": "manpower issue at vendor works",
+      "label": "supplier",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0050",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0041",
+      "remark": "delayed",
+      "label": "unknown",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0009",
+      "remark": "mill allotment pending, yr end rush",
+      "label": "supplier",
+      "days_late": 17
+     },
+     {
+      "order_id": "PO-0027",
+      "remark": "manpower issue at vendor works",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0002",
+      "remark": "FAT slot not available, testing delayed",
+      "label": "supplier",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0035",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 3
+     }
+    ]
+   },
+   "confidence": "high",
+   "confidence_reasons": [
+    "reliability based on 60 past orders"
+   ],
+   "needs_human_review": false
+  },
+  "B": {
+   "bidder_id": "B",
+   "p_late": {
+    "value": 0.9102,
+    "unit": "probability",
+    "source": "Delivery risk agent: 10,000 simulated runs + CPM replay (routes.csv, risk_factors.csv, schedule.csv, delivery_history.csv)",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": "simulation error margin +/- 0.006"
+   },
+   "days_late_if_late": {
+    "value": 9.9114,
+    "unit": "days",
+    "source": "Average project slip in late runs",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": ""
+   },
+   "slip_p50_days": 8.5,
+   "slip_p80_days": 14.4,
+   "expected_slip_days": 9.03,
+   "expected_slip_se_days": 0.0648,
+   "expected_delay_cost_inr": {
+    "value": 13540724.4675,
+    "unit": "INR",
+    "source": "expected slip x delay cost per day (Synthetic: hall pre-leased from 1 Jul 2027; lost rent per day of slip)",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": ""
+   },
+   "delay_driver": "Diesel generator set, 2,000 kVA (I06): port congestion at JNPT 42%, supplier slip 25%, normal transit variation 17%, customs clearance hold 16%",
+   "slip_days_by_cause": {
+    "port congestion at JNPT": 0.408,
+    "supplier slip": 0.27,
+    "normal transit variation": 0.164,
+    "customs clearance hold": 0.153,
+    "monsoon disruption, Konkan / west": 0.005
+   },
+   "item_risks": [
+    {
+     "item_id": "I01",
+     "item": "TMT steel bars Fe500D, 16 mm and 25 mm",
+     "quoted_lead_weeks": 3.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-04",
+     "arrival_p50": "2027-01-04",
+     "arrival_p80": "2027-01-09",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.13,
+     "avg_days_after_need_by_when_late": 2.8,
+     "p_causes_slip": 0.026,
+     "share_of_project_slip_days": 0.014,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I02",
+     "item": "OPC 53 grade cement",
+     "quoted_lead_weeks": 2.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2026-12-28",
+     "arrival_p50": "2026-12-28",
+     "arrival_p80": "2027-01-02",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.02,
+     "avg_days_after_need_by_when_late": 4.0,
+     "p_causes_slip": 0.005,
+     "share_of_project_slip_days": 0.004,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I03",
+     "item": "Ready-mix concrete M35",
+     "quoted_lead_weeks": 2.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2026-12-28",
+     "arrival_p50": "2026-12-28",
+     "arrival_p80": "2027-01-02",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.018,
+     "avg_days_after_need_by_when_late": 3.9,
+     "p_causes_slip": 0.004,
+     "share_of_project_slip_days": 0.003,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I04",
+     "item": "Structural steel roof beams",
+     "quoted_lead_weeks": 10.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-22",
+     "arrival_p50": "2027-02-22",
+     "arrival_p80": "2027-02-27",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-03-27",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I05",
+     "item": "11 kV/433 V dry-type transformer, 2.5 MVA",
+     "quoted_lead_weeks": 16.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2027-04-05",
+     "arrival_p50": "2027-04-05",
+     "arrival_p80": "2027-04-10",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 5.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I06",
+     "item": "Diesel generator set, 2,000 kVA",
+     "quoted_lead_weeks": 21.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2027-05-10",
+     "arrival_p50": "2027-05-19",
+     "arrival_p80": "2027-05-25",
+     "production_season": "rest of year",
+     "route": "production -> sea -> port -> customs -> road",
+     "need_by": "2027-05-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.921,
+     "avg_days_after_need_by_when_late": 9.7,
+     "p_causes_slip": 0.875,
+     "share_of_project_slip_days": 0.979,
+     "verdict": "critical: often delays the project"
+    },
+    {
+     "item_id": "I07",
+     "item": "Modular UPS, 500 kVA",
+     "quoted_lead_weeks": 8.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-08",
+     "arrival_p50": "2027-02-08",
+     "arrival_p80": "2027-02-13",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "flag": "optimistic quote",
+     "need_by": "2027-05-11",
+     "float_days": 3.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I08",
+     "item": "LT XLPE copper power cable",
+     "quoted_lead_weeks": 10.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-22",
+     "arrival_p50": "2027-02-22",
+     "arrival_p80": "2027-02-27",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I09",
+     "item": "Galvanised cable trays",
+     "quoted_lead_weeks": 5.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-18",
+     "arrival_p50": "2027-01-18",
+     "arrival_p80": "2027-01-23",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-02-10",
+     "float_days": 70.0,
+     "p_arrive_late": 0.001,
+     "avg_days_after_need_by_when_late": 2.2,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I10",
+     "item": "Fire-rated cable sealing",
+     "quoted_lead_weeks": 6.0,
+     "quote_source": "Bid B, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-25",
+     "arrival_p50": "2027-01-25",
+     "arrival_p80": "2027-01-30",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-23",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    }
+   ],
+   "flags": [
+    "optimistic_quote: I07 quoted 8 wk vs normal 10-18 wk (p10-p90, lead_time_norms.csv)"
+   ],
+   "needs_review_items": [],
+   "actions": [
+    {
+     "item_id": "I06",
+     "lever": "L01",
+     "ask": "Bring I06 dispatch forward by 20 days (or place its PO 20 days earlier); production moves from rest of year (51% on time for this supplier) into Jan-Mar (54%)",
+     "p_late_after": 0.178,
+     "item_p_causes_slip_after": 0.045,
+     "expected_slip_days_saved": 8.35,
+     "net_value_inr": {
+      "value": 12530760.8999,
+      "unit": "INR",
+      "source": "(slip days saved x Rs 15.00 lakh/day) - lever cost (Commercial ask; no direct cost assumed (estimate))",
+      "confidence": "low",
+      "is_estimate": true,
+      "note": "lever cost Rs 0"
+     },
+     "worth_it": true
+    },
+    {
+     "item_id": "I06",
+     "lever": "L02",
+     "ask": "Air-freight the imported part for I06",
+     "p_late_after": 0.142,
+     "item_p_causes_slip_after": 0.006,
+     "expected_slip_days_saved": 8.51,
+     "net_value_inr": {
+      "value": 8258631.3647,
+      "unit": "INR",
+      "source": "(slip days saved x Rs 15.00 lakh/day) - lever cost (SYNTHETIC estimate of air-freight premium for the package)",
+      "confidence": "low",
+      "is_estimate": true,
+      "note": "lever cost Rs 45.00 lakh"
+     },
+     "worth_it": true
+    }
+   ],
+   "reliability": {
+    "supplier_id": "B",
+    "overall": {
+     "level": "B",
+     "on_time": {
+      "value": 0.6355,
+      "unit": "probability",
+      "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+      "confidence": "high",
+      "is_estimate": true,
+      "note": "60 orders at this level (23 late through the supplier's own fault, 11 late from outside causes, not counted against it); 90% range 48% to 78%"
+     },
+     "range_90": [
+      0.478,
+      0.781
+     ],
+     "typical_slip_days_when_late": 5.2,
+     "n_orders": 60
+    },
+    "by_season": {
+     "Jan-Mar": {
+      "level": "BxJan-Mar",
+      "on_time": {
+       "value": 0.5394,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "14 orders at this level (5 late through the supplier's own fault, 1 late from outside causes, not counted against it); 90% range 23% to 84%"
+      },
+      "range_90": [
+       0.228,
+       0.835
+      ],
+      "typical_slip_days_when_late": 5.0,
+      "n_orders": 14
+     },
+     "rest of year": {
+      "level": "Bxrest of year",
+      "on_time": {
+       "value": 0.5701,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "medium",
+       "is_estimate": true,
+       "note": "46 orders at this level (18 late through the supplier's own fault, 10 late from outside causes, not counted against it); 90% range 37% to 76%"
+      },
+      "range_90": [
+       0.366,
+       0.763
+      ],
+      "typical_slip_days_when_late": 5.0,
+      "n_orders": 46
+     }
+    },
+    "by_season_and_group": {
+     "Jan-Mar / civil": {
+      "level": "BxJan-Marxcivil",
+      "on_time": {
+       "value": 0.5025,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "5 orders at this level (2 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 15% to 85%"
+      },
+      "range_90": [
+       0.152,
+       0.852
+      ],
+      "typical_slip_days_when_late": 5.4,
+      "n_orders": 5
+     },
+     "Jan-Mar / electrical": {
+      "level": "BxJan-Marxelectrical",
+      "on_time": {
+       "value": 0.5365,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "6 orders at this level (2 late through the supplier's own fault, 1 late from outside causes, not counted against it); 90% range 16% to 89%"
+      },
+      "range_90": [
+       0.159,
+       0.891
+      ],
+      "typical_slip_days_when_late": 4.5,
+      "n_orders": 6
+     },
+     "Jan-Mar / steel": {
+      "level": "BxJan-Marxsteel",
+      "on_time": {
+       "value": 0.5104,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "3 orders at this level (1 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 14% to 87%"
+      },
+      "range_90": [
+       0.14,
+       0.875
+      ],
+      "typical_slip_days_when_late": 5.0,
+      "n_orders": 3
+     },
+     "rest of year / civil": {
+      "level": "Bxrest of yearxcivil",
+      "on_time": {
+       "value": 0.6001,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "8 orders at this level (2 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 26% to 90%"
+      },
+      "range_90": [
+       0.256,
+       0.898
+      ],
+      "typical_slip_days_when_late": 5.6,
+      "n_orders": 8
+     },
+     "rest of year / electrical": {
+      "level": "Bxrest of yearxelectrical",
+      "on_time": {
+       "value": 0.5076,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "medium",
+       "is_estimate": true,
+       "note": "28 orders at this level (12 late through the supplier's own fault, 10 late from outside causes, not counted against it); 90% range 26% to 75%"
+      },
+      "range_90": [
+       0.264,
+       0.75
+      ],
+      "typical_slip_days_when_late": 4.5,
+      "n_orders": 28
+     },
+     "rest of year / steel": {
+      "level": "Bxrest of yearxsteel",
+      "on_time": {
+       "value": 0.6198,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "10 orders at this level (4 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 30% to 89%"
+      },
+      "range_90": [
+       0.299,
+       0.894
+      ],
+      "typical_slip_days_when_late": 5.2,
+      "n_orders": 10
+     }
+    },
+    "evidence": [
+     {
+      "order_id": "PO-0089",
+      "remark": "held in customs for duty assessment",
+      "label": "external:RF02",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0105",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0093",
+      "remark": "pending",
+      "label": "unknown",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0104",
+      "remark": "container stuck at Nhava Sheva",
+      "label": "external:RF01",
+      "days_late": 11
+     },
+     {
+      "order_id": "PO-0088",
+      "remark": "held at JNPT, berth congestion",
+      "label": "external:RF01",
+      "days_late": 12
+     },
+     {
+      "order_id": "PO-0078",
+      "remark": "held at JNPT, berth congestion",
+      "label": "external:RF01",
+      "days_late": 22
+     },
+     {
+      "order_id": "PO-0111",
+      "remark": "held in customs for duty assessment",
+      "label": "external:RF02",
+      "days_late": 10
+     },
+     {
+      "order_id": "PO-0118",
+      "remark": "FAT slot not available, testing delayed",
+      "label": "supplier",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0103",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 12
+     },
+     {
+      "order_id": "PO-0076",
+      "remark": "delay, see mail",
+      "label": "unknown",
+      "days_late": 13
+     },
+     {
+      "order_id": "PO-0070",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 7
+     },
+     {
+      "order_id": "PO-0101",
+      "remark": "monsoon flooding on route",
+      "label": "external:RF05",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0083",
+      "remark": "despatch delayed by vendor",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0108",
+      "remark": "despatch delayed by vendor",
+      "label": "supplier",
+      "days_late": 19
+     },
+     {
+      "order_id": "PO-0119",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0110",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0092",
+      "remark": "manpower issue at vendor works",
+      "label": "supplier",
+      "days_late": 17
+     },
+     {
+      "order_id": "PO-0096",
+      "remark": "bill of entry pending clearance",
+      "label": "external:RF02",
+      "days_late": 13
+     },
+     {
+      "order_id": "PO-0094",
+      "remark": "FAT slot not available, testing delayed",
+      "label": "supplier",
+      "days_late": 2
+     },
+     {
+      "order_id": "PO-0079",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 2
+     },
+     {
+      "order_id": "PO-0090",
+      "remark": "manpower issue at vendor works",
+      "label": "supplier",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0102",
+      "remark": "held at JNPT, berth congestion",
+      "label": "external:RF01",
+      "days_late": 8
+     },
+     {
+      "order_id": "PO-0082",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0071",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0095",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0091",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 7
+     },
+     {
+      "order_id": "PO-0066",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0098",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0073",
+      "remark": "delay, see mail",
+      "label": "unknown",
+      "days_late": 8
+     },
+     {
+      "order_id": "PO-0075",
+      "remark": "monsoon flooding on route",
+      "label": "external:RF05",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0062",
+      "remark": "delayed",
+      "label": "unknown",
+      "days_late": 8
+     },
+     {
+      "order_id": "PO-0069",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0120",
+      "remark": "FAT slot not available, testing delayed",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0113",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 4
+     }
+    ]
+   },
+   "confidence": "high",
+   "confidence_reasons": [
+    "reliability based on 60 past orders"
+   ],
+   "needs_human_review": false
+  },
+  "C": {
+   "bidder_id": "C",
+   "p_late": {
+    "value": 0.0146,
+    "unit": "probability",
+    "source": "Delivery risk agent: 10,000 simulated runs + CPM replay (routes.csv, risk_factors.csv, schedule.csv, delivery_history.csv)",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": "simulation error margin +/- 0.002"
+   },
+   "days_late_if_late": {
+    "value": 4.4176,
+    "unit": "days",
+    "source": "Average project slip in late runs",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": ""
+   },
+   "slip_p50_days": 0.0,
+   "slip_p80_days": 0.0,
+   "expected_slip_days": 0.07,
+   "expected_slip_se_days": 0.0069,
+   "expected_delay_cost_inr": {
+    "value": 97694.3771,
+    "unit": "INR",
+    "source": "expected slip x delay cost per day (Synthetic: hall pre-leased from 1 Jul 2027; lost rent per day of slip)",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": ""
+   },
+   "delay_driver": "No item is likely to delay the project",
+   "slip_days_by_cause": {
+    "supplier slip": 0.994,
+    "normal transit variation": 0.006
+   },
+   "item_risks": [
+    {
+     "item_id": "I01",
+     "item": "TMT steel bars Fe500D, 16 mm and 25 mm",
+     "quoted_lead_weeks": 3.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-04",
+     "arrival_p50": "2027-01-04",
+     "arrival_p80": "2027-01-04",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.014,
+     "avg_days_after_need_by_when_late": 3.7,
+     "p_causes_slip": 0.011,
+     "share_of_project_slip_days": 0.783,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I02",
+     "item": "OPC 53 grade cement",
+     "quoted_lead_weeks": 2.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2026-12-28",
+     "arrival_p50": "2026-12-28",
+     "arrival_p80": "2026-12-28",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.002,
+     "avg_days_after_need_by_when_late": 4.2,
+     "p_causes_slip": 0.001,
+     "share_of_project_slip_days": 0.097,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I03",
+     "item": "Ready-mix concrete M35",
+     "quoted_lead_weeks": 2.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2026-12-28",
+     "arrival_p50": "2026-12-28",
+     "arrival_p80": "2026-12-28",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.001,
+     "avg_days_after_need_by_when_late": 4.1,
+     "p_causes_slip": 0.001,
+     "share_of_project_slip_days": 0.082,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I04",
+     "item": "Structural steel roof beams",
+     "quoted_lead_weeks": 10.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-22",
+     "arrival_p50": "2027-02-22",
+     "arrival_p80": "2027-02-22",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-03-27",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I05",
+     "item": "11 kV/433 V dry-type transformer, 2.5 MVA",
+     "quoted_lead_weeks": 16.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2027-04-05",
+     "arrival_p50": "2027-04-05",
+     "arrival_p80": "2027-04-05",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 5.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I06",
+     "item": "Diesel generator set, 2,000 kVA",
+     "quoted_lead_weeks": 18.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2027-04-19",
+     "arrival_p50": "2027-04-19",
+     "arrival_p80": "2027-04-19",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.001,
+     "avg_days_after_need_by_when_late": 4.9,
+     "p_causes_slip": 0.001,
+     "share_of_project_slip_days": 0.038,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I07",
+     "item": "Modular UPS, 500 kVA",
+     "quoted_lead_weeks": 14.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2027-03-22",
+     "arrival_p50": "2027-03-22",
+     "arrival_p80": "2027-03-22",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 3.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I08",
+     "item": "LT XLPE copper power cable",
+     "quoted_lead_weeks": 10.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-22",
+     "arrival_p50": "2027-02-22",
+     "arrival_p80": "2027-02-22",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I09",
+     "item": "Galvanised cable trays",
+     "quoted_lead_weeks": 5.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-18",
+     "arrival_p50": "2027-01-18",
+     "arrival_p80": "2027-01-18",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-02-10",
+     "float_days": 70.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 11.2,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I10",
+     "item": "Fire-rated cable sealing",
+     "quoted_lead_weeks": 6.0,
+     "quote_source": "Bid C, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-25",
+     "arrival_p50": "2027-01-25",
+     "arrival_p80": "2027-01-25",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-23",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    }
+   ],
+   "flags": [],
+   "needs_review_items": [],
+   "actions": [],
+   "reliability": {
+    "supplier_id": "C",
+    "overall": {
+     "level": "C",
+     "on_time": {
+      "value": 0.8964,
+      "unit": "probability",
+      "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+      "confidence": "high",
+      "is_estimate": true,
+      "note": "60 orders at this level (5 late through the supplier's own fault, 4 late from outside causes, not counted against it); 90% range 79% to 97%"
+     },
+     "range_90": [
+      0.792,
+      0.97
+     ],
+     "typical_slip_days_when_late": 5.5,
+     "n_orders": 60
+    },
+    "by_season": {
+     "Jan-Mar": {
+      "level": "CxJan-Mar",
+      "on_time": {
+       "value": 0.9487,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "12 orders at this level (0 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 77% to 100%"
+      },
+      "range_90": [
+       0.771,
+       1.0
+      ],
+      "typical_slip_days_when_late": 5.5,
+      "n_orders": 12
+     },
+     "rest of year": {
+      "level": "Cxrest of year",
+      "on_time": {
+       "value": 0.9304,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "high",
+       "is_estimate": true,
+       "note": "48 orders at this level (5 late through the supplier's own fault, 4 late from outside causes, not counted against it); 90% range 82% to 99%"
+      },
+      "range_90": [
+       0.818,
+       0.993
+      ],
+      "typical_slip_days_when_late": 5.1,
+      "n_orders": 48
+     }
+    },
+    "by_season_and_group": {
+     "Jan-Mar / civil": {
+      "level": "CxJan-Marxcivil",
+      "on_time": {
+       "value": 0.9614,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "3 orders at this level (0 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 78% to 100%"
+      },
+      "range_90": [
+       0.782,
+       1.0
+      ],
+      "typical_slip_days_when_late": 5.5,
+      "n_orders": 3
+     },
+     "Jan-Mar / electrical": {
+      "level": "CxJan-Marxelectrical",
+      "on_time": {
+       "value": 0.9654,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "6 orders at this level (0 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 80% to 100%"
+      },
+      "range_90": [
+       0.805,
+       1.0
+      ],
+      "typical_slip_days_when_late": 5.5,
+      "n_orders": 6
+     },
+     "Jan-Mar / steel": {
+      "level": "CxJan-Marxsteel",
+      "on_time": {
+       "value": 0.9576,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "3 orders at this level (0 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 76% to 100%"
+      },
+      "range_90": [
+       0.76,
+       1.0
+      ],
+      "typical_slip_days_when_late": 5.5,
+      "n_orders": 3
+     },
+     "rest of year / civil": {
+      "level": "Cxrest of yearxcivil",
+      "on_time": {
+       "value": 0.9702,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "11 orders at this level (0 late through the supplier's own fault, 1 late from outside causes, not counted against it); 90% range 85% to 100%"
+      },
+      "range_90": [
+       0.847,
+       1.0
+      ],
+      "typical_slip_days_when_late": 5.1,
+      "n_orders": 11
+     },
+     "rest of year / electrical": {
+      "level": "Cxrest of yearxelectrical",
+      "on_time": {
+       "value": 0.9366,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "medium",
+       "is_estimate": true,
+       "note": "24 orders at this level (3 late through the supplier's own fault, 3 late from outside causes, not counted against it); 90% range 79% to 100%"
+      },
+      "range_90": [
+       0.787,
+       0.999
+      ],
+      "typical_slip_days_when_late": 4.9,
+      "n_orders": 24
+     },
+     "rest of year / steel": {
+      "level": "Cxrest of yearxsteel",
+      "on_time": {
+       "value": 0.899,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "13 orders at this level (2 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 69% to 100%"
+      },
+      "range_90": [
+       0.688,
+       0.997
+      ],
+      "typical_slip_days_when_late": 5.1,
+      "n_orders": 13
+     }
+    },
+    "evidence": [
+     {
+      "order_id": "PO-0161",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0139",
+      "remark": "pending",
+      "label": "unknown",
+      "days_late": 2
+     },
+     {
+      "order_id": "PO-0155",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0158",
+      "remark": "manpower issue at vendor works",
+      "label": "supplier",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0159",
+      "remark": "late - followed up",
+      "label": "unknown",
+      "days_late": 9
+     },
+     {
+      "order_id": "PO-0124",
+      "remark": "delay, see mail",
+      "label": "unknown",
+      "days_late": 2
+     },
+     {
+      "order_id": "PO-0172",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0166",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0150",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 4
+     }
+    ]
+   },
+   "confidence": "high",
+   "confidence_reasons": [
+    "reliability based on 60 past orders"
+   ],
+   "needs_human_review": false
+  },
+  "D": {
+   "bidder_id": "D",
+   "p_late": {
+    "value": 0.0364,
+    "unit": "probability",
+    "source": "Delivery risk agent: 10,000 simulated runs + CPM replay (routes.csv, risk_factors.csv, schedule.csv, delivery_history.csv)",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": "simulation error margin +/- 0.004"
+   },
+   "days_late_if_late": {
+    "value": 3.4732,
+    "unit": "days",
+    "source": "Average project slip in late runs",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": ""
+   },
+   "slip_p50_days": 0.0,
+   "slip_p80_days": 0.0,
+   "expected_slip_days": 0.13,
+   "expected_slip_se_days": 0.009,
+   "expected_delay_cost_inr": {
+    "value": 192181.2071,
+    "unit": "INR",
+    "source": "expected slip x delay cost per day (Synthetic: hall pre-leased from 1 Jul 2027; lost rent per day of slip)",
+    "confidence": "medium",
+    "is_estimate": true,
+    "note": ""
+   },
+   "delay_driver": "TMT steel bars Fe500D, 16 mm and 25 mm (I01): supplier slip 99%",
+   "slip_days_by_cause": {
+    "supplier slip": 0.991,
+    "normal transit variation": 0.009
+   },
+   "item_risks": [
+    {
+     "item_id": "I01",
+     "item": "TMT steel bars Fe500D, 16 mm and 25 mm",
+     "quoted_lead_weeks": 3.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-04",
+     "arrival_p50": "2027-01-04",
+     "arrival_p80": "2027-01-04",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.021,
+     "avg_days_after_need_by_when_late": 3.1,
+     "p_causes_slip": 0.019,
+     "share_of_project_slip_days": 0.512,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I02",
+     "item": "OPC 53 grade cement",
+     "quoted_lead_weeks": 2.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2026-12-28",
+     "arrival_p50": "2026-12-28",
+     "arrival_p80": "2026-12-28",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.002,
+     "avg_days_after_need_by_when_late": 1.7,
+     "p_causes_slip": 0.002,
+     "share_of_project_slip_days": 0.028,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I03",
+     "item": "Ready-mix concrete M35",
+     "quoted_lead_weeks": 2.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2026-12-28",
+     "arrival_p50": "2026-12-28",
+     "arrival_p80": "2026-12-28",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-01-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.002,
+     "avg_days_after_need_by_when_late": 3.7,
+     "p_causes_slip": 0.002,
+     "share_of_project_slip_days": 0.05,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I04",
+     "item": "Structural steel roof beams",
+     "quoted_lead_weeks": 10.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-22",
+     "arrival_p50": "2027-02-22",
+     "arrival_p80": "2027-02-22",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-03-27",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I05",
+     "item": "11 kV/433 V dry-type transformer, 2.5 MVA",
+     "quoted_lead_weeks": 16.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2027-04-05",
+     "arrival_p50": "2027-04-05",
+     "arrival_p80": "2027-04-05",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 5.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I06",
+     "item": "Diesel generator set, 2,000 kVA",
+     "quoted_lead_weeks": 20.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2027-05-03",
+     "arrival_p50": "2027-05-03",
+     "arrival_p80": "2027-05-03",
+     "production_season": "rest of year",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.018,
+     "avg_days_after_need_by_when_late": 3.0,
+     "p_causes_slip": 0.015,
+     "share_of_project_slip_days": 0.409,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I07",
+     "item": "Modular UPS, 500 kVA",
+     "quoted_lead_weeks": 14.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2027-03-22",
+     "arrival_p50": "2027-03-22",
+     "arrival_p80": "2027-03-22",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 3.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I08",
+     "item": "LT XLPE copper power cable",
+     "quoted_lead_weeks": 10.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-22",
+     "arrival_p50": "2027-02-25",
+     "arrival_p80": "2027-02-27",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-11",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    },
+    {
+     "item_id": "I09",
+     "item": "Galvanised cable trays",
+     "quoted_lead_weeks": 8.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2027-02-08",
+     "arrival_p50": "2027-02-10",
+     "arrival_p80": "2027-02-12",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-02-10",
+     "float_days": 70.0,
+     "p_arrive_late": 0.599,
+     "avg_days_after_need_by_when_late": 2.7,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "late but harmless: spare time absorbs it"
+    },
+    {
+     "item_id": "I10",
+     "item": "Fire-rated cable sealing",
+     "quoted_lead_weeks": 6.0,
+     "quote_source": "Bid D, p.6 (delivery schedule)",
+     "promised_arrival": "2027-01-25",
+     "arrival_p50": "2027-01-28",
+     "arrival_p80": "2027-01-30",
+     "production_season": "Jan-Mar",
+     "route": "production -> road",
+     "need_by": "2027-05-23",
+     "float_days": 0.0,
+     "p_arrive_late": 0.0,
+     "avg_days_after_need_by_when_late": 0.0,
+     "p_causes_slip": 0.0,
+     "share_of_project_slip_days": 0.0,
+     "verdict": "low impact"
+    }
+   ],
+   "flags": [],
+   "needs_review_items": [],
+   "actions": [
+    {
+     "item_id": "I09",
+     "lever": "none",
+     "advice": "No action needed: arrives late in 60% of runs but has 70 days of spare time"
+    }
+   ],
+   "reliability": {
+    "supplier_id": "D",
+    "overall": {
+     "level": "D",
+     "on_time": {
+      "value": 0.874,
+      "unit": "probability",
+      "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+      "confidence": "high",
+      "is_estimate": true,
+      "note": "60 orders at this level (6 late through the supplier's own fault, 13 late from outside causes, not counted against it); 90% range 76% to 96%"
+     },
+     "range_90": [
+      0.762,
+      0.957
+     ],
+     "typical_slip_days_when_late": 5.2,
+     "n_orders": 60
+    },
+    "by_season": {
+     "Jan-Mar": {
+      "level": "DxJan-Mar",
+      "on_time": {
+       "value": 0.9041,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "medium",
+       "is_estimate": true,
+       "note": "14 orders at this level (1 late through the supplier's own fault, 5 late from outside causes, not counted against it); 90% range 71% to 100%"
+      },
+      "range_90": [
+       0.709,
+       0.997
+      ],
+      "typical_slip_days_when_late": 5.0,
+      "n_orders": 14
+     },
+     "rest of year": {
+      "level": "Dxrest of year",
+      "on_time": {
+       "value": 0.9027,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "medium",
+       "is_estimate": true,
+       "note": "46 orders at this level (5 late through the supplier's own fault, 8 late from outside causes, not counted against it); 90% range 77% to 99%"
+      },
+      "range_90": [
+       0.765,
+       0.986
+      ],
+      "typical_slip_days_when_late": 4.8,
+      "n_orders": 46
+     }
+    },
+    "by_season_and_group": {
+     "Jan-Mar / civil": {
+      "level": "DxJan-Marxcivil",
+      "on_time": {
+       "value": 0.9271,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "3 orders at this level (0 late through the supplier's own fault, 0 late from outside causes, not counted against it); 90% range 67% to 100%"
+      },
+      "range_90": [
+       0.67,
+       1.0
+      ],
+      "typical_slip_days_when_late": 5.0,
+      "n_orders": 3
+     },
+     "Jan-Mar / electrical": {
+      "level": "DxJan-Marxelectrical",
+      "on_time": {
+       "value": 0.8953,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "9 orders at this level (1 late through the supplier's own fault, 3 late from outside causes, not counted against it); 90% range 67% to 100%"
+      },
+      "range_90": [
+       0.671,
+       0.998
+      ],
+      "typical_slip_days_when_late": 4.9,
+      "n_orders": 9
+     },
+     "Jan-Mar / steel": {
+      "level": "DxJan-Marxsteel",
+      "on_time": {
+       "value": 0.9209,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "2 orders at this level (0 late through the supplier's own fault, 2 late from outside causes, not counted against it); 90% range 64% to 100%"
+      },
+      "range_90": [
+       0.643,
+       1.0
+      ],
+      "typical_slip_days_when_late": 5.0,
+      "n_orders": 2
+     },
+     "rest of year / civil": {
+      "level": "Dxrest of yearxcivil",
+      "on_time": {
+       "value": 0.8202,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "4 orders at this level (1 late through the supplier's own fault, 2 late from outside causes, not counted against it); 90% range 48% to 99%"
+      },
+      "range_90": [
+       0.48,
+       0.994
+      ],
+      "typical_slip_days_when_late": 4.5,
+      "n_orders": 4
+     },
+     "rest of year / electrical": {
+      "level": "Dxrest of yearxelectrical",
+      "on_time": {
+       "value": 0.9088,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "medium",
+       "is_estimate": true,
+       "note": "26 orders at this level (4 late through the supplier's own fault, 4 late from outside causes, not counted against it); 90% range 74% to 99%"
+      },
+      "range_90": [
+       0.744,
+       0.994
+      ],
+      "typical_slip_days_when_late": 4.8,
+      "n_orders": 26
+     },
+     "rest of year / steel": {
+      "level": "Dxrest of yearxsteel",
+      "on_time": {
+       "value": 0.9577,
+       "unit": "probability",
+       "source": "delivery_history.csv; Beta prior 80% industry on-time (SYNTHETIC), shrinkage by level",
+       "confidence": "low",
+       "is_estimate": true,
+       "note": "16 orders at this level (0 late through the supplier's own fault, 2 late from outside causes, not counted against it); 90% range 81% to 100%"
+      },
+      "range_90": [
+       0.807,
+       1.0
+      ],
+      "typical_slip_days_when_late": 4.8,
+      "n_orders": 16
+     }
+    },
+    "evidence": [
+     {
+      "order_id": "PO-0196",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0191",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0222",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 2
+     },
+     {
+      "order_id": "PO-0194",
+      "remark": "dense fog delay",
+      "label": "external:RF03",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0220",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 11
+     },
+     {
+      "order_id": "PO-0219",
+      "remark": "monsoon flooding on route",
+      "label": "external:RF05",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0181",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0217",
+      "remark": "monsoon flooding on route",
+      "label": "external:RF05",
+      "days_late": 6
+     },
+     {
+      "order_id": "PO-0210",
+      "remark": "vendor production backlog",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0235",
+      "remark": "low visibility, convoy stopped near Panipat",
+      "label": "external:RF03",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0230",
+      "remark": "manpower issue at vendor works",
+      "label": "supplier",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0184",
+      "remark": "raw material shortage at works",
+      "label": "supplier",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0211",
+      "remark": "FAT slot not available, testing delayed",
+      "label": "supplier",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0236",
+      "remark": "dense fog delay",
+      "label": "external:RF03",
+      "days_late": 4
+     },
+     {
+      "order_id": "PO-0183",
+      "remark": "dense fog delay",
+      "label": "external:RF03",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0185",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 2
+     },
+     {
+      "order_id": "PO-0229",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 3
+     },
+     {
+      "order_id": "PO-0187",
+      "remark": "heavy rain, ghat road closed",
+      "label": "external:RF05",
+      "days_late": 5
+     },
+     {
+      "order_id": "PO-0188",
+      "remark": "fog on NH44, truck halted",
+      "label": "external:RF03",
+      "days_late": 4
+     }
+    ]
+   },
+   "confidence": "high",
+   "confidence_reasons": [
+    "reliability based on 60 past orders"
+   ],
+   "needs_human_review": false
+  }
+ },
+ "sensitivity": {
+  "baseline_expected_slip_days": {
+   "A": 2.18,
+   "B": 8.96,
+   "C": 0.07,
+   "D": 0.12
+  },
+  "tests": [
+   {
+    "factor": "RF01",
+    "name": "Port congestion at JNPT",
+    "probability_x": 0.5,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 6.94,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF01",
+    "name": "Port congestion at JNPT",
+    "probability_x": 2.0,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 12.95,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF02",
+    "name": "Customs clearance hold",
+    "probability_x": 0.5,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 8.25,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF02",
+    "name": "Customs clearance hold",
+    "probability_x": 2.0,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 10.42,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF03",
+    "name": "Dense fog on north India roads",
+    "probability_x": 0.5,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 8.96,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF03",
+    "name": "Dense fog on north India roads",
+    "probability_x": 2.0,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 8.96,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF04",
+    "name": "Dense fog on north India rail",
+    "probability_x": 0.5,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 8.96,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF04",
+    "name": "Dense fog on north India rail",
+    "probability_x": 2.0,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 8.96,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF05",
+    "name": "Monsoon disruption, Konkan / west",
+    "probability_x": 0.5,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 8.93,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   },
+   {
+    "factor": "RF05",
+    "name": "Monsoon disruption, Konkan / west",
+    "probability_x": 2.0,
+    "expected_slip_days": {
+     "A": 2.18,
+     "B": 9.02,
+     "C": 0.07,
+     "D": 0.12
+    },
+    "ranking_flips": []
+   }
+  ],
+  "bidders_whose_ranking_depends_on": {},
+  "method": "Each factor's probability x0.5 and x2; same random numbers; flip = order by expected slip reverses for a gap > 0.25 day"
+ },
+ "negotiation_inputs": [
+  {
+   "bidder_id": "A",
+   "p_late": 0.313,
+   "days_late_if_late": 6.7,
+   "delay_driver": "TMT steel bars Fe500D, 16 mm and 25 mm (I01): supplier slip 100%",
+   "delay_source": "Delivery risk agent: 10,000 simulated runs + CPM replay; confidence high",
+   "expected_slip_se_days": 0.0505,
+   "reliability_score": 0.771,
+   "reliability_source": "Delivery risk agent: delivery_history.csv, 60 orders, 90% range 64%-89%"
+  },
+  {
+   "bidder_id": "B",
+   "p_late": 0.91,
+   "days_late_if_late": 9.9,
+   "delay_driver": "Diesel generator set, 2,000 kVA (I06): port congestion at JNPT 42%, supplier slip 25%, normal transit variation 17%, customs clearance hold 16%",
+   "delay_source": "Delivery risk agent: 10,000 simulated runs + CPM replay; confidence high",
+   "expected_slip_se_days": 0.0648,
+   "reliability_score": 0.635,
+   "reliability_source": "Delivery risk agent: delivery_history.csv, 60 orders, 90% range 48%-78%"
+  },
+  {
+   "bidder_id": "C",
+   "p_late": 0.015,
+   "days_late_if_late": 4.4,
+   "delay_driver": "No item is likely to delay the project",
+   "delay_source": "Delivery risk agent: 10,000 simulated runs + CPM replay; confidence high",
+   "expected_slip_se_days": 0.0069,
+   "reliability_score": 0.896,
+   "reliability_source": "Delivery risk agent: delivery_history.csv, 60 orders, 90% range 79%-97%"
+  },
+  {
+   "bidder_id": "D",
+   "p_late": 0.036,
+   "days_late_if_late": 3.5,
+   "delay_driver": "TMT steel bars Fe500D, 16 mm and 25 mm (I01): supplier slip 99%",
+   "delay_source": "Delivery risk agent: 10,000 simulated runs + CPM replay; confidence high",
+   "expected_slip_se_days": 0.009,
+   "reliability_score": 0.874,
+   "reliability_source": "Delivery risk agent: delivery_history.csv, 60 orders, 90% range 76%-96%"
+  }
+ ],
+ "disclaimer": "All risks are ESTIMATES from a simulation, with stated confidence. This run uses SYNTHETIC data with fictional suppliers. Numbers come from code; an LLM only labels history remarks, from a fixed list."
+}

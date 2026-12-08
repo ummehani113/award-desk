@@ -1,0 +1,50 @@
+{
+ "main": {
+  "planted": 8,
+  "found": 8,
+  "missed": [],
+  "false_alarms": [],
+  "citations": {
+   "citations_accepted": 168,
+   "citations_rejected": 0
+  }
+ },
+ "swapped": {
+  "planted": 8,
+  "found": 8,
+  "missed": [],
+  "false_alarms": [],
+  "citations": {
+   "citations_accepted": 169,
+   "citations_rejected": 0
+  }
+ },
+ "clean": {
+  "planted": 0,
+  "found": 0,
+  "missed": [],
+  "false_alarms": [],
+  "citations": {
+   "citations_accepted": 175,
+   "citations_rejected": 0
+  }
+ },
+ "heldout_param_names": {
+  "dev": {
+   "correct": 11,
+   "to_human": 1,
+   "wrong": 0,
+   "n": 12
+  },
+  "test": {
+   "correct": 10,
+   "to_human": 2,
+   "wrong": 0,
+   "n": 12
+  }
+ },
+ "overall": {
+  "precision": 1.0,
+  "recall": 1.0
+ }
+}

@@ -1,0 +1,52 @@
+{
+  "scenario": "swapped",
+  "seed": 7,
+  "missing_items": {
+    "A": [
+      "I08"
+    ],
+    "D": [
+      "I05"
+    ]
+  },
+  "exclusion_clause_items": {
+    "A": [
+      "I08"
+    ]
+  },
+  "freight_ex_works": [
+    "A"
+  ],
+  "gst_extra": [
+    "C"
+  ],
+  "escalation": [
+    "D"
+  ],
+  "short_validity": [],
+  "arithmetic_errors": {
+    "A": [
+      "I03"
+    ]
+  },
+  "unit_conversions": {
+    "B": [
+      "I08"
+    ]
+  },
+  "abnormally_low": {
+    "B": [
+      "I07"
+    ]
+  },
+  "collusion_groups": [
+    [
+      "B",
+      "C"
+    ]
+  ],
+  "prequal_fail": [
+    "D"
+  ],
+  "note": "Hidden answer key. The agent never reads this file."
+}

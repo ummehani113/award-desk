@@ -1,0 +1,218 @@
+{
+ "main (demo)": {
+  "stories": {
+   "A": "q1_steel_queue",
+   "B": "imported_engine",
+   "C": "reliable",
+   "D": "north_route"
+  },
+  "checks": [
+   {
+    "bidder": "A",
+    "story": "q1_steel_queue",
+    "check": "driver is rebar (I01) via supplier slip",
+    "passed": true
+   },
+   {
+    "bidder": "A",
+    "story": "q1_steel_queue",
+    "check": "Jan-Mar steel on-time (44%) below rest of year (77%)",
+    "passed": true
+   },
+   {
+    "bidder": "A",
+    "story": "q1_steel_queue",
+    "check": "suggests ordering rebar earlier",
+    "passed": true
+   },
+   {
+    "bidder": "B",
+    "story": "imported_engine",
+    "check": "driver is generators (I06)",
+    "passed": true
+   },
+   {
+    "bidder": "B",
+    "story": "imported_engine",
+    "check": "port + customs share of slip days 56% (>= 30%)",
+    "passed": true
+   },
+   {
+    "bidder": "B",
+    "story": "imported_engine",
+    "check": "flags optimistic UPS quote (I07)",
+    "passed": true
+   },
+   {
+    "bidder": "B",
+    "story": "imported_engine",
+    "check": "suggests air-freight",
+    "passed": true
+   },
+   {
+    "bidder": "C",
+    "story": "reliable",
+    "check": "lowest P(late) (lowest is C)",
+    "passed": true
+   },
+   {
+    "bidder": "D",
+    "story": "north_route",
+    "check": "trays often late (60%) but harmless (0% cause a slip)",
+    "passed": true
+   },
+   {
+    "bidder": "D",
+    "story": "north_route",
+    "check": "no paid action for trays",
+    "passed": true
+   }
+  ],
+  "calibration": [
+   {
+    "bidder": "A",
+    "story": "q1_steel_queue",
+    "agent_p_late": 0.313,
+    "true_rate": 0.478,
+    "brier_agent": 0.2765,
+    "brier_naive_50pct": 0.25,
+    "brier_placeholder": 0.25
+   },
+   {
+    "bidder": "B",
+    "story": "imported_engine",
+    "agent_p_late": 0.91,
+    "true_rate": 0.883,
+    "brier_agent": 0.1039,
+    "brier_naive_50pct": 0.25,
+    "brier_placeholder": 0.1043
+   },
+   {
+    "bidder": "C",
+    "story": "reliable",
+    "agent_p_late": 0.015,
+    "true_rate": 0.003,
+    "brier_agent": 0.0035,
+    "brier_naive_50pct": 0.25,
+    "brier_placeholder": 0.0127
+   },
+   {
+    "bidder": "D",
+    "story": "north_route",
+    "agent_p_late": 0.036,
+    "true_rate": 0.132,
+    "brier_agent": 0.1235,
+    "brier_naive_50pct": 0.25,
+    "brier_placeholder": 0.2157
+   }
+  ]
+ },
+ "swapped (seed 7)": {
+  "stories": {
+   "A": "north_route",
+   "B": "q1_steel_queue",
+   "C": "imported_engine",
+   "D": "reliable"
+  },
+  "checks": [
+   {
+    "bidder": "A",
+    "story": "north_route",
+    "check": "trays often late (63%) but harmless (0% cause a slip)",
+    "passed": true
+   },
+   {
+    "bidder": "A",
+    "story": "north_route",
+    "check": "no paid action for trays",
+    "passed": true
+   },
+   {
+    "bidder": "B",
+    "story": "q1_steel_queue",
+    "check": "driver is rebar (I01) via supplier slip",
+    "passed": true
+   },
+   {
+    "bidder": "B",
+    "story": "q1_steel_queue",
+    "check": "Jan-Mar steel on-time (46%) below rest of year (90%)",
+    "passed": true
+   },
+   {
+    "bidder": "B",
+    "story": "q1_steel_queue",
+    "check": "suggests ordering rebar earlier",
+    "passed": true
+   },
+   {
+    "bidder": "C",
+    "story": "imported_engine",
+    "check": "driver is generators (I06)",
+    "passed": true
+   },
+   {
+    "bidder": "C",
+    "story": "imported_engine",
+    "check": "port + customs share of slip days 61% (>= 30%)",
+    "passed": true
+   },
+   {
+    "bidder": "C",
+    "story": "imported_engine",
+    "check": "flags optimistic UPS quote (I07)",
+    "passed": true
+   },
+   {
+    "bidder": "C",
+    "story": "imported_engine",
+    "check": "suggests air-freight",
+    "passed": true
+   },
+   {
+    "bidder": "D",
+    "story": "reliable",
+    "check": "lowest P(late) (lowest is D)",
+    "passed": true
+   }
+  ],
+  "calibration": [
+   {
+    "bidder": "A",
+    "story": "north_route",
+    "agent_p_late": 0.05,
+    "true_rate": 0.119,
+    "brier_agent": 0.11,
+    "brier_naive_50pct": 0.25,
+    "brier_placeholder": null
+   },
+   {
+    "bidder": "B",
+    "story": "q1_steel_queue",
+    "agent_p_late": 0.481,
+    "true_rate": 0.493,
+    "brier_agent": 0.2501,
+    "brier_naive_50pct": 0.25,
+    "brier_placeholder": null
+   },
+   {
+    "bidder": "C",
+    "story": "imported_engine",
+    "agent_p_late": 0.853,
+    "true_rate": 0.872,
+    "brier_agent": 0.1121,
+    "brier_naive_50pct": 0.25,
+    "brier_placeholder": null
+   },
+   {
+    "bidder": "D",
+    "story": "reliable",
+    "agent_p_late": 0.006,
+    "true_rate": 0.003,
+    "brier_agent": 0.003,
+    "brier_naive_50pct": 0.25,
+    "brier_placeholder": null
+   }
+  ]
+ }
+}

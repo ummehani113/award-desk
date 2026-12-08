@@ -1,0 +1,56 @@
+{
+  "scenario": "swapped",
+  "seed": 7,
+  "stories": {
+    "A": "north_route",
+    "B": "q1_steel_queue",
+    "C": "imported_engine",
+    "D": "reliable"
+  },
+  "story_truth": {
+    "reliable": {
+      "on_time": 0.93,
+      "slip_median": 3
+    },
+    "q1_steel_queue": {
+      "on_time": 0.86,
+      "slip_median": 5,
+      "q1_steel_on_time": 0.4,
+      "q1_steel_slip_median": 11
+    },
+    "imported_engine": {
+      "on_time": 0.72,
+      "slip_median": 7
+    },
+    "north_route": {
+      "on_time": 0.8,
+      "slip_median": 6
+    }
+  },
+  "slip_sigma": 0.5,
+  "expected_findings": {
+    "A": {
+      "late_but_harmless_item": "I09",
+      "harmless_cause": "RF03"
+    },
+    "B": {
+      "top_item": "I01",
+      "top_cause": "supplier_slip",
+      "critical": true,
+      "q1_steel_reliability_lower": true
+    },
+    "C": {
+      "top_item": "I06",
+      "top_cause_any_of": [
+        "RF01",
+        "RF02"
+      ],
+      "critical": true,
+      "optimistic_quote_item": "I07"
+    },
+    "D": {
+      "lowest_risk": true
+    }
+  },
+  "note": "Hidden answer key. The agent never reads this file."
+}

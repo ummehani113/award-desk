@@ -1,0 +1,14 @@
+activity_id,name,duration_days,predecessors,materials,is_milestone
+A01,Site mobilisation,10,,,False
+A02,Foundations,30,A01,I01;I02;I03,False
+A03,RCC frame,45,A02,I01;I02;I03,False
+A04,Roof steel erection,20,A03,I04,False
+A05,Building enclosure,25,A04,,False
+A06,Cable tray installation (service trench),20,A02,I09,False
+A07,Transformer installation,10,A05,I05,False
+A08,LT cabling,12,A05;A06,I08,False
+A09,UPS installation,12,A05,I07,False
+A10,Generator installation,15,A05,I06,False
+A11,Fire-rated sealing,3,A08,I10,False
+A12,Testing and commissioning,30,A07;A09;A10;A11,,False
+A13,Data hall ready for fit-out,0,A12,,True

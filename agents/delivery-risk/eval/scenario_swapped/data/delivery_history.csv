@@ -1,0 +1,241 @@
+order_id,supplier_id,item_category,order_date,promised_date,actual_date,qty_ordered,qty_received,remarks,source
+PO-0010,A,dg_set,2023-01-21,2023-06-23,2023-06-23,123,123,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0035,A,dg_set,2023-01-29,2023-07-02,2023-07-08,109,109,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0041,A,ups,2023-02-12,2023-05-23,2023-05-23,78,78,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0055,A,cable_tray,2023-02-22,2023-04-08,2023-04-07,153,153,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0045,A,cable,2023-03-30,2023-06-07,2023-06-04,37,37,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0059,A,fire_sealing,2023-05-07,2023-06-20,2023-06-19,60,60,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0040,A,rebar,2023-05-27,2023-06-16,2023-06-16,75,75,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0002,A,fire_sealing,2023-07-07,2023-08-20,2023-08-23,118,118,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0057,A,cement,2023-08-09,2023-08-23,2023-08-29,61,61,raw material shortage at works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0018,A,rebar,2023-08-14,2023-09-04,2023-09-07,78,78,late - followed up,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0006,A,transformer,2023-09-24,2024-01-14,2024-01-12,52,52,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0037,A,dg_set,2023-10-29,2024-04-02,2024-04-01,92,92,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0053,A,cable,2023-12-03,2024-02-13,2024-02-15,148,139,dense fog delay,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0048,A,ups,2023-12-15,2024-03-20,2024-03-19,111,86,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0019,A,rebar,2023-12-21,2024-01-11,2024-01-16,65,65,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0029,A,cable_tray,2024-01-12,2024-02-24,2024-02-24,75,75,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0014,A,cable,2024-02-04,2024-04-15,2024-04-15,199,199,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0011,A,cable_tray,2024-02-06,2024-03-17,2024-03-22,194,194,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0020,A,cable,2024-03-02,2024-05-10,2024-05-08,63,63,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0015,A,structural_steel,2024-03-15,2024-05-21,2024-05-27,194,194,vendor production backlog,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0017,A,cement,2024-03-19,2024-04-05,2024-04-05,47,47,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0030,A,dg_set,2024-03-25,2024-08-29,2024-08-27,37,37,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0039,A,fire_sealing,2024-04-05,2024-05-19,2024-05-17,71,71,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0056,A,cable_tray,2024-04-08,2024-05-18,2024-05-27,186,186,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0036,A,cable_tray,2024-04-21,2024-06-01,2024-05-31,59,59,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0049,A,cable_tray,2024-04-27,2024-06-09,2024-06-09,159,159,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0044,A,structural_steel,2024-07-10,2024-09-17,2024-09-17,54,54,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0008,A,ups,2024-07-27,2024-11-01,2024-10-31,111,111,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0038,A,ups,2024-08-02,2024-11-11,2024-11-19,43,43,vendor production backlog,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0058,A,structural_steel,2024-08-28,2024-11-06,2024-11-06,161,161,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0042,A,ups,2024-09-13,2024-12-17,2024-12-16,190,190,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0028,A,cable_tray,2024-09-14,2024-10-28,2024-10-27,119,119,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0047,A,cable,2024-11-17,2025-01-26,2025-01-27,111,111,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0032,A,cable,2025-01-19,2025-03-29,2025-03-27,45,45,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0009,A,cable,2025-03-13,2025-05-22,2025-05-22,190,190,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0026,A,rebar,2025-03-25,2025-04-18,2025-04-21,153,137,"FAT slot not available, testing delayed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0052,A,rmc,2025-04-15,2025-04-27,2025-04-26,49,49,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0021,A,cement,2025-04-27,2025-05-08,2025-05-07,78,78,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0033,A,structural_steel,2025-04-29,2025-07-05,2025-07-09,102,102,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0046,A,cable_tray,2025-05-17,2025-06-28,2025-06-26,165,165,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0007,A,cable,2025-05-25,2025-08-06,2025-08-04,49,49,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0034,A,dg_set,2025-07-04,2025-12-02,2025-12-02,99,99,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0023,A,structural_steel,2025-09-27,2025-12-08,2025-12-08,149,149,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0022,A,cement,2025-12-14,2025-12-28,2025-12-26,137,137,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0054,A,fire_sealing,2025-12-27,2026-02-07,2026-02-05,190,190,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0013,A,cable_tray,2026-02-22,2026-04-02,2026-04-06,89,89,despatch delayed by vendor,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0003,A,cement,2026-02-28,2026-03-16,2026-03-17,27,22,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0024,A,cable_tray,2026-03-12,2026-04-26,2026-04-24,142,142,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0060,A,rmc,2026-04-03,2026-04-14,2026-04-12,71,71,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0050,A,transformer,2026-04-06,2026-07-28,2026-07-31,157,157,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0051,A,cable,2026-04-11,2026-06-21,2026-07-04,90,90,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0043,A,dg_set,2026-05-06,2026-10-05,2026-10-03,55,42,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0031,A,cable,2026-07-04,2026-09-11,2026-09-14,42,42,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0027,A,cable_tray,2026-07-10,2026-08-23,2026-08-28,64,64,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0001,A,dg_set,2026-09-12,2027-02-14,2027-02-12,60,54,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0016,A,structural_steel,2026-09-22,2026-12-01,2026-11-29,25,25,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0005,A,cable,2026-10-16,2026-12-26,2026-12-23,109,109,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0004,A,dg_set,2026-10-18,2027-03-21,2027-03-20,78,58,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0025,A,cable_tray,2026-10-20,2026-12-01,2026-11-30,22,22,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0012,A,cable,2026-11-06,2027-01-14,2027-01-17,92,72,dense fog delay,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0078,B,dg_set,2023-04-21,2023-09-19,2023-09-25,144,144,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0103,B,structural_steel,2023-05-02,2023-07-11,2023-07-13,13,13,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0112,B,cement,2023-06-16,2023-06-30,2023-06-30,149,149,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0074,B,rebar,2023-07-25,2023-08-12,2023-08-12,78,78,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0082,B,rebar,2023-07-26,2023-08-15,2023-08-22,173,173,"FAT slot not available, testing delayed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0091,B,dg_set,2023-07-29,2023-12-27,2024-01-01,122,122,"delay, see mail",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0072,B,structural_steel,2023-07-30,2023-10-07,2023-10-07,46,46,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0120,B,rebar,2023-09-04,2023-09-26,2023-09-24,177,177,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0080,B,transformer,2023-10-06,2024-01-24,2024-01-23,76,76,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0063,B,structural_steel,2023-11-21,2024-01-29,2024-01-29,95,95,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0070,B,rebar,2023-11-28,2023-12-20,2023-12-18,174,129,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0086,B,transformer,2023-12-01,2024-03-21,2024-03-21,88,88,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0088,B,cable_tray,2023-12-01,2024-01-15,2024-01-21,153,153,mill allocation queue - despatch delayed,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0061,B,fire_sealing,2023-12-21,2024-02-01,2024-01-31,53,53,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0094,B,dg_set,2024-01-09,2024-06-10,2024-06-14,52,52,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0108,B,rebar,2024-02-03,2024-02-25,2024-02-23,145,108,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0062,B,structural_steel,2024-02-06,2024-04-19,2024-04-18,187,171,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0102,B,fire_sealing,2024-03-07,2024-04-21,2024-04-20,150,150,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0079,B,rebar,2024-03-25,2024-04-17,2024-04-16,34,34,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0073,B,rmc,2024-04-18,2024-04-25,2024-04-23,25,25,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0067,B,rebar,2024-05-09,2024-05-29,2024-05-28,194,194,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0084,B,cable,2024-05-25,2024-08-05,2024-08-03,81,81,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0104,B,rebar,2024-06-18,2024-07-11,2024-07-16,102,102,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0083,B,rebar,2024-06-29,2024-07-19,2024-07-20,160,160,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0066,B,cement,2024-06-30,2024-07-13,2024-07-12,37,37,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0071,B,structural_steel,2024-07-26,2024-10-02,2024-10-06,104,104,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0096,B,rebar,2024-08-04,2024-08-26,2024-08-24,46,46,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0119,B,rmc,2024-08-15,2024-08-22,2024-08-21,54,54,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0098,B,structural_steel,2024-08-20,2024-10-30,2024-10-30,46,46,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0089,B,cable_tray,2024-09-20,2024-10-30,2024-10-29,177,177,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0093,B,rebar,2024-11-13,2024-12-04,2024-12-04,164,164,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0095,B,rebar,2024-12-13,2024-12-31,2024-12-29,123,123,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0092,B,rebar,2025-02-01,2025-02-21,2025-03-04,35,35,rolling schedule slipped at mill,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0077,B,rebar,2025-03-05,2025-03-29,2025-04-03,74,74,"mill allotment pending, yr end rush",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0069,B,transformer,2025-04-28,2025-08-19,2025-08-22,18,18,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0076,B,ups,2025-05-05,2025-08-10,2025-08-11,57,57,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0113,B,rebar,2025-05-15,2025-06-05,2025-06-07,191,191,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0118,B,structural_steel,2025-07-16,2025-09-22,2025-09-21,27,27,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0111,B,rebar,2025-08-27,2025-09-18,2025-09-20,131,131,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0114,B,ups,2025-09-08,2025-12-12,2025-12-27,181,181,late - followed up,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0115,B,rebar,2025-10-23,2025-11-13,2025-11-13,176,176,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0107,B,rebar,2025-11-02,2025-11-21,2025-11-25,98,81,despatch delayed by vendor,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0117,B,cable_tray,2025-11-08,2025-12-17,2025-12-17,75,75,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0087,B,rebar,2025-12-10,2026-01-03,2026-01-01,39,39,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0105,B,rebar,2026-01-23,2026-02-11,2026-02-21,133,133,"mill allotment pending, yr end rush",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0075,B,cable_tray,2026-02-04,2026-03-19,2026-04-13,56,56,"mill allotment pending, yr end rush",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0116,B,cable,2026-02-12,2026-04-21,2026-04-19,82,82,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0065,B,rebar,2026-02-20,2026-03-15,2026-04-04,32,32,mill allocation queue - despatch delayed,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0068,B,rebar,2026-02-26,2026-03-17,2026-03-16,154,154,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0064,B,structural_steel,2026-03-03,2026-05-14,2026-05-12,108,108,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0085,B,dg_set,2026-03-22,2026-08-23,2026-08-23,7,7,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0090,B,transformer,2026-03-26,2026-07-16,2026-07-15,84,84,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0109,B,rebar,2026-04-18,2026-05-08,2026-05-07,182,182,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0097,B,cable,2026-05-22,2026-07-30,2026-08-05,63,63,pending,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0100,B,cable_tray,2026-05-27,2026-07-05,2026-07-04,125,125,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0110,B,rebar,2026-06-26,2026-07-14,2026-07-20,168,122,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0101,B,structural_steel,2026-08-06,2026-10-17,2026-10-17,100,100,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0081,B,transformer,2026-08-10,2026-11-29,2026-11-28,100,100,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0106,B,rebar,2026-08-30,2026-09-18,2026-09-22,113,113,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0099,B,rebar,2026-11-02,2026-11-20,2026-11-18,81,81,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0149,C,dg_set,2023-03-07,2023-08-05,2023-08-08,166,166,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0134,C,dg_set,2023-04-08,2023-09-12,2023-09-23,45,45,vendor production backlog,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0167,C,cable,2023-05-06,2023-07-18,2023-07-17,39,39,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0156,C,transformer,2023-05-10,2023-09-01,2023-09-06,37,37,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0175,C,cable,2023-05-30,2023-08-11,2023-08-12,127,127,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0133,C,dg_set,2023-06-16,2023-11-17,2023-11-17,89,89,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0173,C,structural_steel,2023-07-22,2023-10-03,2023-10-12,183,171,vendor production backlog,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0177,C,cable,2023-08-04,2023-10-12,2023-10-11,109,109,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0122,C,dg_set,2023-11-02,2024-04-07,2024-05-02,31,31,vessel waiting at port,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0162,C,rmc,2023-12-17,2023-12-26,2023-12-24,74,74,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0136,C,structural_steel,2024-02-21,2024-05-04,2024-05-08,23,23,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0171,C,rebar,2024-03-07,2024-03-31,2024-03-29,8,8,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0178,C,dg_set,2024-03-18,2024-08-21,2024-08-25,30,30,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0153,C,dg_set,2024-03-20,2024-08-19,2024-08-19,41,41,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0169,C,fire_sealing,2024-05-18,2024-06-30,2024-07-04,159,159,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0164,C,dg_set,2024-06-06,2024-11-09,2024-11-13,189,189,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0155,C,rebar,2024-06-22,2024-07-16,2024-07-15,107,96,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0159,C,rmc,2024-06-26,2024-07-06,2024-07-05,26,26,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0138,C,ups,2024-07-14,2024-10-20,2024-10-18,23,23,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0179,C,rebar,2024-08-06,2024-08-26,2024-08-27,6,6,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0128,C,dg_set,2024-08-19,2025-01-23,2025-01-23,108,108,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0129,C,structural_steel,2024-10-27,2025-01-02,2025-01-02,96,96,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0157,C,ups,2024-11-15,2025-02-19,2025-02-18,53,53,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0163,C,cable,2024-11-27,2025-02-04,2025-02-03,60,60,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0176,C,cable_tray,2025-01-18,2025-03-03,2025-03-02,105,105,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0172,C,cement,2025-04-17,2025-05-02,2025-04-30,103,103,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0168,C,dg_set,2025-04-30,2025-10-03,2025-10-09,95,95,held in customs for duty assessment,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0124,C,rmc,2025-05-16,2025-05-24,2025-05-22,26,26,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0160,C,rmc,2025-05-30,2025-06-10,2025-06-08,27,23,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0150,C,fire_sealing,2025-06-06,2025-07-15,2025-07-14,52,52,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0152,C,ups,2025-08-09,2025-11-14,2025-11-12,23,23,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0135,C,ups,2025-08-28,2025-12-04,2025-12-09,11,11,late - followed up,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0174,C,dg_set,2025-09-23,2026-02-22,2026-02-21,6,6,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0154,C,fire_sealing,2025-10-15,2025-11-27,2025-11-27,54,54,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0158,C,cable_tray,2025-11-02,2025-12-15,2025-12-20,121,121,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0170,C,rmc,2025-11-02,2025-11-15,2025-12-02,151,151,vendor production backlog,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0125,C,dg_set,2025-11-08,2026-04-08,2026-04-07,76,76,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0130,C,structural_steel,2025-11-19,2026-01-25,2026-02-05,105,105,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0140,C,cable,2025-12-13,2026-02-21,2026-02-20,17,17,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0165,C,fire_sealing,2025-12-19,2026-01-31,2026-01-29,39,39,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0127,C,cable_tray,2025-12-24,2026-02-04,2026-02-02,7,5,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0143,C,cement,2025-12-30,2026-01-11,2026-01-11,51,51,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0142,C,rebar,2026-02-03,2026-02-27,2026-02-26,96,96,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0144,C,fire_sealing,2026-02-06,2026-03-20,2026-03-20,37,37,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0161,C,rebar,2026-02-07,2026-03-03,2026-03-01,55,55,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0132,C,cement,2026-02-09,2026-02-24,2026-03-07,86,70,pending,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0123,C,fire_sealing,2026-02-28,2026-04-09,2026-04-09,17,17,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0139,C,dg_set,2026-03-25,2026-08-27,2026-08-27,178,178,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0148,C,dg_set,2026-04-18,2026-09-22,2026-10-04,76,76,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0180,C,fire_sealing,2026-04-23,2026-06-05,2026-06-04,105,105,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0121,C,dg_set,2026-05-08,2026-10-10,2026-10-21,151,151,manpower issue at vendor works,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0151,C,dg_set,2026-05-24,2026-10-24,2026-11-02,85,85,held in customs for duty assessment,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0131,C,dg_set,2026-06-18,2026-11-21,2026-11-22,192,192,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0146,C,dg_set,2026-06-23,2026-11-27,2026-12-06,93,93,held in customs for duty assessment,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0137,C,structural_steel,2026-06-27,2026-09-04,2026-09-06,175,175,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0147,C,rebar,2026-08-21,2026-09-13,2026-09-17,44,44,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0145,C,rebar,2026-08-29,2026-09-19,2026-09-26,166,166,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0166,C,dg_set,2026-09-01,2027-02-04,2027-02-17,38,38,vessel waiting at port,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0126,C,cable_tray,2026-09-08,2026-10-20,2026-10-19,125,125,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0141,C,cable_tray,2026-11-04,2026-12-15,2026-12-13,60,56,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0214,D,rebar,2023-01-02,2023-01-21,2023-01-19,152,152,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0236,D,cable,2023-01-24,2023-04-02,2023-03-31,27,27,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0223,D,dg_set,2023-01-31,2023-07-05,2023-07-03,46,46,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0205,D,cement,2023-03-14,2023-03-27,2023-03-25,16,16,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0230,D,fire_sealing,2023-03-27,2023-05-10,2023-05-09,89,89,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0195,D,structural_steel,2023-03-29,2023-06-07,2023-06-05,112,112,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0189,D,ups,2023-05-07,2023-08-15,2023-08-14,125,125,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0224,D,cable_tray,2023-06-25,2023-08-03,2023-08-02,75,75,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0229,D,rmc,2023-09-15,2023-09-25,2023-09-25,90,90,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0239,D,transformer,2023-09-17,2024-01-10,2024-01-09,77,77,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0197,D,structural_steel,2023-10-02,2023-12-09,2023-12-07,84,84,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0210,D,transformer,2023-10-03,2024-01-20,2024-01-18,54,54,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0215,D,rmc,2023-10-21,2023-10-28,2023-10-28,6,6,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0222,D,cable_tray,2023-10-29,2023-12-10,2023-12-09,150,150,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0181,D,ups,2023-11-10,2024-02-17,2024-02-17,112,112,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0187,D,cable,2023-12-13,2024-02-24,2024-02-22,18,18,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0199,D,cement,2024-01-10,2024-01-27,2024-01-25,185,185,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0191,D,structural_steel,2024-01-14,2024-03-23,2024-03-21,33,33,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0219,D,fire_sealing,2024-01-28,2024-03-12,2024-03-11,170,170,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0235,D,cement,2024-03-18,2024-04-04,2024-04-02,150,150,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0231,D,cable_tray,2024-04-09,2024-05-24,2024-05-22,34,34,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0204,D,transformer,2024-04-28,2024-08-19,2024-08-18,75,75,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0220,D,transformer,2024-06-03,2024-09-20,2024-09-26,112,112,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0196,D,rebar,2024-07-06,2024-07-29,2024-07-30,58,58,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0217,D,fire_sealing,2024-07-19,2024-08-28,2024-08-27,12,12,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0188,D,rebar,2024-07-30,2024-08-18,2024-08-16,58,58,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0200,D,ups,2024-08-08,2024-11-16,2024-11-15,187,187,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0207,D,transformer,2024-10-09,2025-01-31,2025-01-29,128,96,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0232,D,rmc,2024-11-21,2024-12-03,2024-12-01,132,132,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0192,D,cable,2024-11-24,2025-02-02,2025-02-02,57,57,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0202,D,transformer,2025-01-09,2025-04-28,2025-04-28,199,199,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0206,D,dg_set,2025-02-02,2025-07-04,2025-07-03,159,159,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0211,D,transformer,2025-02-15,2025-06-04,2025-06-03,68,68,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0186,D,cable,2025-04-18,2025-06-26,2025-06-29,114,114,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0218,D,structural_steel,2025-04-21,2025-07-03,2025-07-08,16,16,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0221,D,cable,2025-05-08,2025-07-20,2025-07-18,46,46,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0190,D,structural_steel,2025-05-16,2025-07-23,2025-07-22,28,28,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0183,D,rebar,2025-06-29,2025-07-22,2025-07-21,177,177,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0182,D,rebar,2025-07-14,2025-08-04,2025-08-06,104,104,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0234,D,cable,2025-07-27,2025-10-03,2025-10-02,54,54,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0208,D,dg_set,2025-09-21,2026-02-23,2026-02-22,176,176,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0201,D,cable_tray,2025-09-24,2025-11-05,2025-11-03,170,170,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0198,D,fire_sealing,2025-11-24,2026-01-02,2026-01-01,90,90,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0238,D,transformer,2025-12-07,2026-03-26,2026-03-26,81,81,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0216,D,dg_set,2025-12-28,2026-06-01,2026-05-30,17,17,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0240,D,cable,2025-12-29,2026-03-09,2026-03-07,169,169,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0203,D,cable_tray,2026-03-08,2026-04-17,2026-04-17,133,133,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0226,D,rebar,2026-03-10,2026-03-30,2026-03-28,94,94,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0225,D,fire_sealing,2026-03-30,2026-05-12,2026-05-12,66,66,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0237,D,dg_set,2026-04-21,2026-09-25,2026-09-28,114,114,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0227,D,rmc,2026-04-24,2026-05-04,2026-05-03,144,144,received OK,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0213,D,cable_tray,2026-05-21,2026-06-29,2026-06-27,27,27,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0194,D,cement,2026-05-26,2026-06-11,2026-06-13,112,112,"heavy rain, ghat road closed",SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0184,D,cable_tray,2026-06-04,2026-07-14,2026-07-19,197,197,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0233,D,rmc,2026-06-07,2026-06-19,2026-06-23,120,120,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0193,D,ups,2026-06-10,2026-09-14,2026-09-16,75,75,monsoon flooding on route,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0209,D,cement,2026-07-29,2026-08-15,2026-08-15,175,175,GRN done,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0212,D,cable_tray,2026-08-10,2026-09-20,2026-09-20,147,147,ok,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0185,D,cable_tray,2026-11-18,2027-01-01,2026-12-31,187,187,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN
+PO-0228,D,cable_tray,2026-11-29,2027-01-10,2027-01-09,137,137,,SYNTHETIC goods-received record. Production: buyer's ERP / GRN

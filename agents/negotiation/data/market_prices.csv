@@ -1,0 +1,11 @@
+item_id,item,unit,qty,market_rate_inr,est_unit_cost_inr,min_margin_pct,source,confidence
+I01,"TMT steel bars Fe500D, 16 mm and 25 mm",tonne,1800,58000,53940.0,3.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I02,OPC 53 grade cement,bag,40000,380,345.8,3.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I03,Ready-mix concrete M35,m3,12000,6800,6120.0,4.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I04,Structural steel roof beams,tonne,600,78000,70980.0,4.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I05,"11 kV/433 V dry-type transformer, 2.5 MVA",unit,6,3800000,3268000.0,5.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I06,"Diesel generator set, 2,000 kVA",unit,6,19000000,16150000.0,5.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I07,"Modular UPS, 500 kVA",unit,12,4500000,3690000.0,6.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I08,LT XLPE copper power cable,km,25,2800000,2548000.0,4.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I09,Galvanised cable trays,m,8000,1400,1232.0,5.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium
+I10,Fire-rated cable sealing,set,400,12000,9600.0,6.0,SYNTHETIC benchmark. Production: public wholesale price index + standard labour/transport margin,medium

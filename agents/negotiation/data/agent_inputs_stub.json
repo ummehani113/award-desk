@@ -1,0 +1,101 @@
+{
+  "tender": {
+    "tender_id": "DDPL-MAH-DH1-2026-07",
+    "buyer": "Demo Datacentres Pvt Ltd (fictional)",
+    "site": "10 MW data centre, Mahape, Navi Mumbai (synthetic scenario)",
+    "package": "Structural and power materials for Data Hall 1",
+    "materials_deadline": "first materials 11 Jan 2027, last 23 May 2027",
+    "delay_cost_per_day_inr": 1500000,
+    "delay_cost_source": "Synthetic: hall pre-leased from 1 Jul 2027; lost rent per day of slip",
+    "data_is_synthetic": true
+  },
+  "bidders": [
+    {
+      "bidder_id": "A",
+      "name": "Demo Supplier A (fictional)",
+      "quoted_total_inr": 486496000.0,
+      "scope_gaps": [
+        {
+          "item_id": "I01",
+          "description": "Quoted Fe500 instead of Fe500D (ductile grade required for seismic zone III)",
+          "cost_to_close_inr": 7200000,
+          "source": "Spec-compliance agent (stub): Bid A p.4 vs tender spec cl. 3.2",
+          "confidence": "high"
+        },
+        {
+          "item_id": "I10",
+          "description": "Fire-rated cable sealing not quoted",
+          "cost_to_close_inr": 4560000.0,
+          "source": "Spec-compliance agent (stub): item absent from Bid A schedule; priced at median of other bids",
+          "confidence": "medium"
+        }
+      ],
+      "p_late": 0.5,
+      "days_late_if_late": 20,
+      "delay_driver": "Rebar mill allocation queue in Q1",
+      "delay_source": "Logistics Monte Carlo agent (stub values)",
+      "reliability_score": 0.62,
+      "reliability_source": "Bayesian reliability agent (stub values)",
+      "prequal_passed": true,
+      "collusion_group": "A",
+      "collusion_note": "Signs of coordination with D: identical odd rate Rs 1,387.50/m on cable trays, D priced ~2.5% above A on every line, A and D alternate wins in past tenders",
+      "collusion_source": "Collusion-check agent (stub)"
+    },
+    {
+      "bidder_id": "B",
+      "name": "Demo Supplier B (fictional)",
+      "quoted_total_inr": 492416000.0,
+      "scope_gaps": [],
+      "p_late": 0.85,
+      "days_late_if_late": 35,
+      "delay_driver": "Generator sets quoted at 20-week lead time",
+      "delay_source": "Logistics Monte Carlo agent (stub values)",
+      "reliability_score": 0.71,
+      "reliability_source": "Bayesian reliability agent (stub values)",
+      "prequal_passed": true,
+      "collusion_group": null,
+      "collusion_note": "",
+      "collusion_source": ""
+    },
+    {
+      "bidder_id": "C",
+      "name": "Demo Supplier C (fictional)",
+      "quoted_total_inr": 500496000.0,
+      "scope_gaps": [],
+      "p_late": 0.1,
+      "days_late_if_late": 5,
+      "delay_driver": "No critical item beyond 12 weeks",
+      "delay_source": "Logistics Monte Carlo agent (stub values)",
+      "reliability_score": 0.86,
+      "reliability_source": "Bayesian reliability agent (stub values)",
+      "prequal_passed": true,
+      "collusion_group": null,
+      "collusion_note": "",
+      "collusion_source": ""
+    },
+    {
+      "bidder_id": "D",
+      "name": "Demo Supplier D (fictional)",
+      "quoted_total_inr": 498366680.0,
+      "scope_gaps": [
+        {
+          "item_id": "I10",
+          "description": "Fire-rated cable sealing not quoted",
+          "cost_to_close_inr": 4560000.0,
+          "source": "Spec-compliance agent (stub): item absent from Bid D schedule; priced at median of other bids",
+          "confidence": "medium"
+        }
+      ],
+      "p_late": 0.45,
+      "days_late_if_late": 18,
+      "delay_driver": "Rebar mill allocation queue in Q1",
+      "delay_source": "Logistics Monte Carlo agent (stub values)",
+      "reliability_score": 0.58,
+      "reliability_source": "Bayesian reliability agent (stub values)",
+      "prequal_passed": true,
+      "collusion_group": "A",
+      "collusion_note": "Signs of coordination with A (see A)",
+      "collusion_source": "Collusion-check agent (stub)"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "scenario": "swapped",
+  "seed": 7,
+  "findings": [
+    {
+      "bidder": "C",
+      "item_id": "I01",
+      "param": "grade",
+      "status": "deviates"
+    },
+    {
+      "bidder": "C",
+      "item_id": "I01",
+      "param": "ts_ys_ratio",
+      "status": "deviates"
+    },
+    {
+      "bidder": "B",
+      "item_id": "I07",
+      "param": "rating",
+      "status": "deviates"
+    },
+    {
+      "bidder": "B",
+      "item_id": "I07",
+      "param": "rating",
+      "status": "conflicting"
+    },
+    {
+      "bidder": "D",
+      "item_id": "I09",
+      "param": "zinc",
+      "status": "deviates"
+    },
+    {
+      "bidder": "A",
+      "item_id": "I05",
+      "param": "type",
+      "status": "deviates"
+    },
+    {
+      "bidder": "D",
+      "item_id": "I08",
+      "param": "conductor",
+      "status": "deviates"
+    },
+    {
+      "bidder": "B",
+      "item_id": "I05",
+      "param": "*",
+      "status": "missing_submittal"
+    }
+  ],
+  "note": "Hidden answer key. The agent never reads this file. Every other requirement complies."
+}

@@ -1,0 +1,51 @@
+product_id,item_id,make,model,lead_time_weeks,param,value,unit,source
+P01,I01,Deccan Steel (fictional),DS-TMT 500D,3,grade,Fe500D,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P01,I01,Deccan Steel (fictional),DS-TMT 500D,3,proof_stress,530,N/mm2,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P01,I01,Deccan Steel (fictional),DS-TMT 500D,3,ts_ys_ratio,1.14,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P01,I01,Deccan Steel (fictional),DS-TMT 500D,3,elongation,18,%,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P02,I01,Everest Rolling (fictional),ER-550D,4,grade,Fe550D,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P02,I01,Everest Rolling (fictional),ER-550D,4,proof_stress,575,N/mm2,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P02,I01,Everest Rolling (fictional),ER-550D,4,ts_ys_ratio,1.12,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P02,I01,Everest Rolling (fictional),ER-550D,4,elongation,16.5,%,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P03,I01,Budget Bars (fictional),BB-500,2,grade,Fe500,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P03,I01,Budget Bars (fictional),BB-500,2,proof_stress,520,N/mm2,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P03,I01,Budget Bars (fictional),BB-500,2,ts_ys_ratio,1.09,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P03,I01,Budget Bars (fictional),BB-500,2,elongation,13,%,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P04,I07,Falcon Systems (fictional),FS-M400,8,rating,400,kVA,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P04,I07,Falcon Systems (fictional),FS-M400,8,efficiency,96.5,%,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P04,I07,Falcon Systems (fictional),FS-M400,8,backup,12,min,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P04,I07,Falcon Systems (fictional),FS-M400,8,hot_swap,Yes,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P05,I07,Falcon Systems (fictional),FS-M500,10,rating,500,kVA,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P05,I07,Falcon Systems (fictional),FS-M500,10,efficiency,96.6,%,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P05,I07,Falcon Systems (fictional),FS-M500,10,backup,10,min,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P05,I07,Falcon Systems (fictional),FS-M500,10,hot_swap,Yes,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P06,I07,Coastal Power (fictional),CP-600X,14,rating,600,kVA,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P06,I07,Coastal Power (fictional),CP-600X,14,efficiency,95.5,%,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P06,I07,Coastal Power (fictional),CP-600X,14,backup,15,min,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P06,I07,Coastal Power (fictional),CP-600X,14,hot_swap,Yes,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P07,I06,Bharat Equip (fictional),BE-2000P,20,rating,2000,kVA,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P07,I06,Bharat Equip (fictional),BE-2000P,20,voltage,415,V,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P07,I06,Bharat Equip (fictional),BE-2000P,20,frequency,50,Hz,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P07,I06,Bharat Equip (fictional),BE-2000P,20,emission,CPCB IV+,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P07,I06,Bharat Equip (fictional),BE-2000P,20,noise,74,dB(A),SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P08,I06,Alpha Works (fictional),AW-2250,16,rating,2250,kVA,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P08,I06,Alpha Works (fictional),AW-2250,16,voltage,415,V,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P08,I06,Alpha Works (fictional),AW-2250,16,frequency,50,Hz,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P08,I06,Alpha Works (fictional),AW-2250,16,emission,CPCB II,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P08,I06,Alpha Works (fictional),AW-2250,16,noise,78,dB(A),SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P09,I10,SealTech (fictional),ST-120,4,fire_rating,120,min,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P10,I10,FireStop Co (fictional),FS-240,5,fire_rating,4,h,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P11,I05,Everest Elec (fictional),EE-2500CR,16,rating,2.5,MVA,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P11,I05,Everest Elec (fictional),EE-2500CR,16,hv,11,kV,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P11,I05,Everest Elec (fictional),EE-2500CR,16,lv,433,V,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P11,I05,Everest Elec (fictional),EE-2500CR,16,type,"Dry type, cast resin",,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P11,I05,Everest Elec (fictional),EE-2500CR,16,vector,Dyn11,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P11,I05,Everest Elec (fictional),EE-2500CR,16,impedance,6.25,%,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P12,I09,Alpha Works (fictional),AW-CT610,5,finish,Hot-dip galvanised,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P12,I09,Alpha Works (fictional),AW-CT610,5,zinc,610,g/m2,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P12,I09,Alpha Works (fictional),AW-CT610,5,thickness,2,mm,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P13,I08,Coastal Power (fictional),CP-XLPE-Cu,10,conductor,Copper,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P13,I08,Coastal Power (fictional),CP-XLPE-Cu,10,insulation,XLPE,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P13,I08,Coastal Power (fictional),CP-XLPE-Cu,10,voltage_grade,1.1,kV,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P13,I08,Coastal Power (fictional),CP-XLPE-Cu,10,armour,Yes,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets
+P13,I08,Coastal Power (fictional),CP-XLPE-Cu,10,sheath,FRLS,,SYNTHETIC catalogue (fictional makes). Production: OEM datasheets

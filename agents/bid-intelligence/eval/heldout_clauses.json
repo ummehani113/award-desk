@@ -1,0 +1,103 @@
+{
+ "note": "Real-world clause wordings NOT used by the generator. 'dev' was used to improve the rules; 'test' was written before any change and never used for tuning.",
+ "dev": [
+  [
+   "Rates are exclusive of taxes and duties.",
+   "gst_extra"
+  ],
+  [
+   "IGST @ 18% shall be payable additionally.",
+   "gst_extra"
+  ],
+  [
+   "Price basis: FOR destination.",
+   "delivered_to_site"
+  ],
+  [
+   "Delivery: FOT our works, Pune.",
+   "ex_works"
+  ],
+  [
+   "Offer validity: 60 (sixty) days.",
+   "validity"
+  ],
+  [
+   "Our offer shall remain open for acceptance for 45 days.",
+   "validity"
+  ],
+  [
+   "Cabling works excluded.",
+   "exclusion"
+  ],
+  [
+   "Prices are subject to change without notice.",
+   "escalation"
+  ],
+  [
+   "Unloading and shifting at site in buyer scope.",
+   "exclusion"
+  ],
+  [
+   "PVC clause as per IEEMA for transformers.",
+   "escalation"
+  ],
+  [
+   "All taxes as applicable will be extra.",
+   "gst_extra"
+  ],
+  [
+   "Transit insurance to be arranged by the purchaser.",
+   "ex_works"
+  ]
+ ],
+ "test": [
+  [
+   "GST @18% extra.",
+   "gst_extra"
+  ],
+  [
+   "Taxes and duties: extra at actuals.",
+   "gst_extra"
+  ],
+  [
+   "Prices inclusive of all taxes.",
+   "gst_inclusive"
+  ],
+  [
+   "Delivery basis: Ex-godown Bhiwandi.",
+   "ex_works"
+  ],
+  [
+   "Freight: to pay basis.",
+   "ex_works"
+  ],
+  [
+   "Price basis: F.O.R. site Mahape.",
+   "delivered_to_site"
+  ],
+  [
+   "Validity: 30 days.",
+   "validity"
+  ],
+  [
+   "The offer is valid till 31.12.2026.",
+   "validity"
+  ],
+  [
+   "Steel portion subject to market fluctuation at the time of supply.",
+   "escalation"
+  ],
+  [
+   "Civil works for transformer plinth not in our scope.",
+   "exclusion"
+  ],
+  [
+   "Earthing materials shall be supplied by client.",
+   "exclusion"
+  ],
+  [
+   "Rates are firm.",
+   "firm_price"
+  ]
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "scenario": "clean",
+  "seed": 11,
+  "missing_items": {},
+  "exclusion_clause_items": {},
+  "freight_ex_works": [],
+  "gst_extra": [],
+  "escalation": [],
+  "short_validity": [],
+  "arithmetic_errors": {},
+  "unit_conversions": {},
+  "abnormally_low": {},
+  "collusion_groups": [],
+  "prequal_fail": [],
+  "note": "Hidden answer key. The agent never reads this file."
+}

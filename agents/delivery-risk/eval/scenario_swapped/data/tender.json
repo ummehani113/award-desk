@@ -1,0 +1,13 @@
+{
+  "tender_id": "DDPL-MAH-DH1-2026-07",
+  "buyer": "Demo Datacentres Pvt Ltd (fictional)",
+  "site": "10 MW data centre, Mahape, Navi Mumbai (synthetic scenario)",
+  "package": "Structural and power materials for Data Hall 1",
+  "po_date": "2026-12-14",
+  "project_start": "2027-01-04",
+  "site_handling_days": 3,
+  "materials_deadline": "2027-03-31",
+  "delay_cost_per_day_inr": 1500000,
+  "delay_cost_source": "Synthetic: hall pre-leased from 1 Jul 2027; lost rent per day of slip",
+  "data_is_synthetic": true
+}

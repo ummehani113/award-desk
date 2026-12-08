@@ -1,0 +1,42 @@
+{
+  "scenario": "main",
+  "seed": 42,
+  "missing_items": {
+    "A": [
+      "I10"
+    ],
+    "D": [
+      "I10"
+    ]
+  },
+  "exclusion_clause_items": {
+    "A": [
+      "I10"
+    ]
+  },
+  "freight_ex_works": [
+    "B"
+  ],
+  "gst_extra": [],
+  "escalation": [
+    "A"
+  ],
+  "short_validity": [
+    "D"
+  ],
+  "arithmetic_errors": {
+    "C": [
+      "I08"
+    ]
+  },
+  "unit_conversions": {},
+  "abnormally_low": {},
+  "collusion_groups": [
+    [
+      "A",
+      "D"
+    ]
+  ],
+  "prequal_fail": [],
+  "note": "Hidden answer key. The agent never reads this file."
+}

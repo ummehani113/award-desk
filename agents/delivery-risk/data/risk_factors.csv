@@ -1,0 +1,6 @@
+factor_id,name,stage,applies_to_tag,months,probability,min_days,typical_days,max_days,source
+RF01,Port congestion at JNPT,port,port=JNPT,1;2;3;4;5,0.45,4,8,15,SYNTHETIC. Production: port dwell-time data / IMD warnings
+RF02,Customs clearance hold,customs,imported,all,0.25,3,5,10,SYNTHETIC. Production: port dwell-time data / IMD warnings
+RF03,Dense fog on north India roads,road,region=north,12;1;2,0.6,1,3,7,SYNTHETIC. Production: port dwell-time data / IMD warnings
+RF04,Dense fog on north India rail,rail,region=north,12;1;2,0.3,1,2,4,SYNTHETIC. Production: port dwell-time data / IMD warnings
+RF05,"Monsoon disruption, Konkan / west",road,region=west,6;7;8;9,0.35,2,4,9,SYNTHETIC. Production: port dwell-time data / IMD warnings

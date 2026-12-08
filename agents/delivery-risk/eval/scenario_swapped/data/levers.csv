@@ -1,0 +1,4 @@
+lever_id,name,acts_on_stage,cost_inr,new_leg,source
+L01,Advance dispatch / place PO earlier,production,0,,Commercial ask; no direct cost assumed (estimate)
+L02,Air-freight the imported part,sea,4500000,air:4:imported;airport=BOM,SYNTHETIC estimate of air-freight premium for the package
+L03,Switch road leg to rail,road,150000,rail:+1,SYNTHETIC estimate of rail booking and handling

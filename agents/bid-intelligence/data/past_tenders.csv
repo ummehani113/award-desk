@@ -1,0 +1,19 @@
+tender_id,year,bidder_id,quoted_total_cr,final_total_cr,negotiated,won,source
+PT-2024-01,2024,A,12.4,12.03,True,True,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2024-01,2024,D,12.71,12.71,False,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2024-01,2024,B,13.1,12.45,True,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2024-02,2024,D,8.2,8.12,True,True,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2024-02,2024,A,8.41,8.41,False,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2024-02,2024,B,8.9,8.46,True,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2025-01,2025,A,21.6,20.95,True,True,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2025-01,2025,D,22.14,22.14,False,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2025-01,2025,C,22.3,21.85,True,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2025-02,2025,D,15.05,14.92,True,True,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2025-02,2025,A,15.43,15.43,False,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2025-02,2025,B,16.0,15.12,True,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2026-01,2026,A,9.8,9.49,True,True,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2026-01,2026,D,10.05,10.05,False,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2026-01,2026,C,10.1,9.91,True,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2026-02,2026,D,30.4,30.1,True,True,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2026-02,2026,A,31.16,31.16,False,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data
+PT-2026-02,2026,B,32.5,30.94,True,False,SYNTHETIC past tender record. Production: buyer's ERP / GeM award data

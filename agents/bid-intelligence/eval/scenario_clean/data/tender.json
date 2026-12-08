@@ -1,0 +1,22 @@
+{
+  "tender_id": "DDPL-MAH-DH1-2026-07",
+  "buyer": "Demo Datacentres Pvt Ltd (fictional)",
+  "site": "10 MW data centre, Mahape, Navi Mumbai (synthetic scenario)",
+  "package": "Structural and power materials for Data Hall 1",
+  "bid_date": "2026-11-30",
+  "requirements": {
+    "gst_basis": "inclusive",
+    "freight_basis": "delivered to site (FOR Mahape)",
+    "min_validity_days": 90,
+    "min_turnover_cr": 15
+  },
+  "assumptions": {
+    "gst_rate": 0.18,
+    "gst_rate_note": "Assumption for leveling only; the real rate depends on each item's HSN code",
+    "freight_pct_of_material": 0.015,
+    "freight_note": "Synthetic estimate of road freight to Navi Mumbai as a share of material value",
+    "escalation_band_pct": 0.05,
+    "escalation_note": "Synthetic upper band for items under a price-variation clause"
+  },
+  "data_is_synthetic": true
+}

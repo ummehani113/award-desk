@@ -1,0 +1,11 @@
+category,p10_weeks,p50_weeks,p90_weeks,source
+rebar,2,3,5,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+cement,1,2,3,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+rmc,1,1.5,2,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+structural_steel,8,10,14,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+transformer,12,16,22,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+dg_set,18,22,28,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+ups,10,14,18,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+cable,6,10,14,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+cable_tray,4,6,9,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
+fire_sealing,4,6,8,SYNTHETIC norm. Production: buyer's past POs / industry lead-time surveys
