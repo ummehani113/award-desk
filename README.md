@@ -6,7 +6,7 @@ Four specialist agents that Amber can call to award a construction package: read
 them against the spec, predict delivery risk, and negotiate. Built for the **Kaya AI Grand Challenge
 Ed. 2, Track 03 (Vertical Agents)**.
 
-**Demo video:** *(add link)*
+**Demo video:** *https://youtu.be/VHMC-9SiPcU*
 
 ## The problem
 
